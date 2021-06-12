@@ -10,7 +10,7 @@ In this tutorial you will learn how to
 
 Try it yourself: https://vrch.at/straw-vimesscruffy-38abc
 
-![Video demo](Advanced_Tutorial_1/zonedemo.mp4)  
+[Video Demo](https://youtu.be/LwmO3u5kBk0)  
 ![music](Advanced_Tutorial_1/music.png)
 
 # 1. Add BetterPlayerAudio to your world
