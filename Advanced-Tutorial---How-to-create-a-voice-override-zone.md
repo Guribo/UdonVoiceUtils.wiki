@@ -7,7 +7,10 @@ In this tutorial you will learn how to
 4. make the zone affect all players in the zone
 
 # Demo
-![demo](Advanced_Tutorial_1/zonedemo.mp4)  
+
+Try it yourself: https://vrch.at/straw-vimesscruffy-38abc
+
+![Video demo](Advanced_Tutorial_1/zonedemo.mp4)  
 ![music](Advanced_Tutorial_1/music.png)
 
 # 1. Add BetterPlayerAudio to your world
