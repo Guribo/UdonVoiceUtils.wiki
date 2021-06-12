@@ -65,7 +65,7 @@ Try it yourself: https://vrch.at/straw-vimesscruffy-38abc
    <br>
    ![13](Advanced_Tutorial_1/13.png)
 
-   > *Hint: You can also add the VoiceOverrideZone.cs directly and afterwards you can press the button `Convert to UdonBehaviour`<br><br>
+   > *Hint: You can also add the VoiceOverrideZone.cs directly and afterwards you can press the button `Convert to UdonBehaviour`*<br><br>
    > ![12](Advanced_Tutorial_1/12.png)
    
 3. Open the `VoiceOverrideZone.cs` file in your favorite IDE (or Text editor if you don't have one)
