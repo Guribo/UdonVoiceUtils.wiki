@@ -39,7 +39,7 @@ Additionally at least one component is required to add/remove players from the `
 1. Add a single `BetterPlayerAudio` component to an active gameobject in your scene  
    >*Note: Alternatively add the prefab `Assets/Guribo/UdonBetterAudio/Prefabs/BetterPlayerAudio.prefab` to your scene*
 2. Add the prefab `Assets/Guribo/UdonBetterAudio/Prefabs/Examples/VoiceOverrideArea.prefab` to your scene
-3. Locate the component `VoiceOverrideZone` on the added gameobject
+3. Locate the component `BetterPlayerAudioOverride` on the added gameobject
 4. Drag the `BetterPlayerAudio` component into the inspector field called `PlayerAudio`
 5. Navigate to the `Privacy Settings` section and change the `Privacy Channel Id` to any other number that is not -1 to enable a private channel for this zone.
 6. (Optional) Duplicate the zone gameobject for additional zones
@@ -50,7 +50,9 @@ Additionally at least one component is required to add/remove players from the `
 1. Add a single `BetterPlayerAudio` component/prefab to your scene
    >*Note: only if your scene does not contain one yet!*
 2. Add the prefab `Assets/Guribo/UdonBetterAudio/Prefabs/Examples/PickupMicrophone.prefab` to your scene
-3. Locate the component `VoiceOverrideZone` on the added gameobject
+3. Locate the component `BetterPlayerAudioOverride` on the added gameobject
 4. Drag the `BetterPlayerAudio` component into the inspector field called `PlayerAudio`
 5. Navigate to the `Privacy Settings` section and change the `Privacy Channel Id` to any other number that is not -1 to enable a private channel for this zone.
+6. (Optional) Duplicate the microphone gameobject for additional microphones
+7. (Optional) Change the privacy channel for each microphone to match either other zones and/or other microphones
 
