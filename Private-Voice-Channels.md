@@ -33,7 +33,7 @@ Additionally at least one component is required to add/remove players from the `
 |VoiceOverrideZone| player trigger enter| player trigger exit|local|
 
 > *Note:Alternatively you can integrate adding/removing of players to your own custom UdonSharpBehaviours.  
-> For examples of how to do this please start by looking at the [tutorial that explains the creation of the `VoiceOverrideZone`](Tutorial-%231-How-to-create-a-voice-override-zone.md).*
+> For examples of how to do this please start by looking at the [tutorial that explains the creation of the `VoiceOverrideZone`](https://github.com/Guribo/BetterAudio/wiki/Tutorial-%231-How-to-create-a-voice-override-zone).*
 
 ## Example setup with private zones
 1. Add a single `BetterPlayerAudio` component to an active gameobject in your scene  
