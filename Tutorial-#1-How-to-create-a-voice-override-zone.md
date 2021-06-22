@@ -113,7 +113,7 @@ Try it yourself: https://vrch.at/straw-vimesscruffy-38abc
          ...
    ````
    
-7. Now add each entering player to the override and refresh it on the `BetterPlayerAudio` controller
+7. Now add each entering player to the override *(Known issue: this will currently refresh the override of all players added to the override on the `BetterPlayerAudio` controller)*
    > *Note: Use Utilities.IsValid(...) to make sure the objects you are dealing with are not null and are not pending destruction by unity during world leaving.
    > Not doing this can lead to unexpected behaviours when objects get disabled or destroyed.*
    ````c#
