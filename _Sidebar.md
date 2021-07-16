@@ -1,5 +1,5 @@
 # Content
-- [Home](https://github.com/Guribo/BetterAudio/wiki)
+- [Home](https://github.com/Guribo/BetterAudio/wiki/_Sidebar)
 - [Performance](https://github.com/Guribo/BetterAudio/wiki/Performance)
 - [Reverb in VRChat](https://github.com/Guribo/BetterAudio/wiki/Reverb-in-VRChat)
 - [Private Voice Channels](https://github.com/Guribo/BetterAudio/wiki/Private-Voice-Channels)
