@@ -8,7 +8,7 @@
 The UdonSharpbehaviour BetterPlayerAudioOverride is the component which provides custom
 - a **priority** which determines whether a player is affected when added
 - **voice** audio settings
-- **avatar*** audio settings
+- **avatar** audio settings
 - **occlusion** settings
   - **player** occlusion settings
   - **non-player** occlusion settings
