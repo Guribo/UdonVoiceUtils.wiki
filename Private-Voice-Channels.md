@@ -1,7 +1,5 @@
 # Private Voice Channels
 
-*Upcoming release v0.7<br>Subject to change*
-
 ## Overview
 ### Features
 - players in a channel can not be heard by players outside of that channel
@@ -13,10 +11,8 @@
 - Each player can only be in 1 channel at any point in time
 - Entering or leaving a channel takes effect delayed depending on the update rate of the `BetterPlayerAudio` component (more players, longer delay)
 - A player being added to a override does not prevent being added to a different override
-  > *Note: Walking into a private channel zone with a microphone will replace the microphone effect with the zone effect, as will picking up a microphone inside of a zone override the zone effect. This will be addressed in the future.*
-
-### Advice
-- Don't mix zones and microphones yet as any player entering a zone will make any other player in the zone with a microphone switch back to the zone effect/channel. This will be addressed in the future.
+  > *Note: Walking into a private channel with a microphone that has the **same** priority will replace the microphone effect with the private channel effect, as will picking up a microphone inside of a room (with the **same** priority ) override the room effect. 
+> To address this make sure that items that can be carried around into other zones have a higher priority so that their effects stays active.
 
 ## Minimum Requirements
 
@@ -38,7 +34,7 @@ Additionally at least one component is required to add/remove players from the `
 ## Example setup with private zones
 1. Add a single `BetterPlayerAudio` component to an active gameobject in your scene  
    >*Note: Alternatively add the prefab `Assets/Guribo/UdonBetterAudio/Prefabs/BetterPlayerAudio.prefab` to your scene*
-2. Add the prefab `Assets/Guribo/UdonBetterAudio/Prefabs/Examples/VoiceOverrideZone.prefab` to your scene
+2. Add the prefab `Assets/Guribo/UdonBetterAudio/Prefabs/Examples/VoiceOverrideTriggerZone.prefab` to your scene
 3. Locate the component `BetterPlayerAudioOverride` on the added gameobject
 4. Drag the `BetterPlayerAudio` component into the inspector field called `PlayerAudio`
 5. Navigate to the `Privacy Settings` section and change the `Privacy Channel Id` to any other number that is not -1 to enable a private channel for this zone.
