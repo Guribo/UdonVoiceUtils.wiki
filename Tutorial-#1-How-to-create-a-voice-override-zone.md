@@ -1,5 +1,7 @@
 # Overview
 
+This tutorial is an example for creating new, custom behaviours that use BetterAudio functionality.
+
 In this tutorial you will learn how to 
 1. add BetterPlayerAudio to your world
 2. create a trigger for the voice override zone
@@ -7,8 +9,6 @@ In this tutorial you will learn how to
 4. make the zone affect all players in the zone
 
 # Demo
-
-Try it yourself: https://vrch.at/straw-vimesscruffy-38abc
 
 [Video Demo](https://youtu.be/LwmO3u5kBk0)  
 ![music](Advanced_Tutorial_1/music.png)
