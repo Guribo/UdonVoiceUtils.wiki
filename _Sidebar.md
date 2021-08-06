@@ -4,7 +4,7 @@
 - [Reverb in VRChat](https://github.com/Guribo/BetterAudio/wiki/Reverb-in-VRChat)
 - [Private Voice Channels](https://github.com/Guribo/BetterAudio/wiki/Private-Voice-Channels)
 ## Tutorials
-- [Tutorial #1 How to create a voice override zone](https://github.com/Guribo/BetterAudio/wiki/Tutorial-%231-How-to-create-a-voice-override-zone)
+- [Tutorial #1 How to create custom scripts that use a BetterPlayerAudioOverride](https://github.com/Guribo/BetterAudio/wiki/Tutorial-%231-How-to-create-a-voice-override-zone)
 
 ## Components
 - [BetterPlayerAudio](https://github.com/Guribo/BetterAudio/wiki/BetterPlayerAudio)
