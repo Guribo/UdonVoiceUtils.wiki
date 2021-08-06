@@ -1,3 +1,9 @@
+# Note
+> **IMPORTANT: this is an example to show of how to create custom scripts that interact with a `BetterPlayerAudioOverride`.**
+>
+> **You do not need to recreate it to have override zones. A working prefab you can use is already included in the Unity package!**
+---
+
 # Overview
 
 This tutorial is an example for creating new, custom behaviours that use BetterAudio functionality.
