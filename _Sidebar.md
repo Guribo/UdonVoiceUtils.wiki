@@ -19,22 +19,23 @@
 - [Tutorial #2: Private Voice Channels](https://github.com/Guribo/UdonVoiceUtils/wiki/Tutorial-%232-Setting-up-private-voice-channels)
 
 ## Components
-- [PlayerAudioController](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/PlayerAudioController)
-- [PlayerAudioOverride](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/PlayerAudioOverride)
-- [PlayerAudioOverrideList](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/PlayerAudioOverrideList)
-- [PlayerAudioView](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/PlayerAudioView)
-- [PlayerAudioConfigurationModel](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/PlayerAudioConfigurationModel)
-- [SyncedPlayerAudioConfigurationModel](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/SyncedPlayerAudioConfigurationModel)
-- [VoiceUtils](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/VoiceUtils)
-- [IgnoredPlayers](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/IgnoredPlayers)
-- [AudioObstacle](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/AudioObstacle)
+- [PlayerAudioController](https://github.com/Guribo/UdonVoiceUtils/wiki/PlayerAudioController)
+- [PlayerAudioOverride](https://github.com/Guribo/UdonVoiceUtils/wiki/PlayerAudioOverride)
+- [PlayerAudioOverrideList](https://github.com/Guribo/UdonVoiceUtils/wiki/PlayerAudioOverrideList)
+- [PlayerAudioView](https://github.com/Guribo/UdonVoiceUtils/wiki/PlayerAudioView)
+- [PlayerAudioConfigurationModel](https://github.com/Guribo/UdonVoiceUtils/wiki/PlayerAudioConfigurationModel)
+- [SyncedPlayerAudioConfigurationModel](https://github.com/Guribo/UdonVoiceUtils/wiki/SyncedPlayerAudioConfigurationModel)
+- [VoiceUtils](https://github.com/Guribo/UdonVoiceUtils/wiki/VoiceUtils)
+- [IgnoredPlayers](https://github.com/Guribo/UdonVoiceUtils/wiki/IgnoredPlayers)
+- [AudioObstacle](https://github.com/Guribo/UdonVoiceUtils/wiki/AudioObstacle)
+- [DefaultPlayerOcclusion](https://github.com/Guribo/UdonVoiceUtils/wiki/DefaultPlayerOcclusion)
 ### Examples
-- [PickupMicrophone](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/Examples/PickupMicrophone) — MVC microphone system with MicModel/MicController/MicView
-- [VoiceOverrideTriggerZone](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/Examples/VoiceOverrideTriggerZone)
-- [VoiceOverrideRoom](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/Examples/VoiceOverrideRoom)
-  - [VoiceOverrideDoor](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/Examples/VoiceOverrideDoor)
-  - [VoiceOverrideRoomEnterButton](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/Examples/VoiceOverrideRoomEnterButton)
-  - [VoiceOverrideRoomExitButton](https://github.com/Guribo/UdonVoiceUtils/wiki/Components/Examples/VoiceOverrideRoomExitButton)
+- [PickupMicrophone](https://github.com/Guribo/UdonVoiceUtils/wiki/PickupMicrophone) — MVC microphone system with MicModel/MicController/MicView
+- [VoiceOverrideTriggerZone](https://github.com/Guribo/UdonVoiceUtils/wiki/VoiceOverrideTriggerZone)
+- [VoiceOverrideRoom](https://github.com/Guribo/UdonVoiceUtils/wiki/VoiceOverrideRoom)
+  - [VoiceOverrideDoor](https://github.com/Guribo/UdonVoiceUtils/wiki/VoiceOverrideDoor)
+  - [VoiceOverrideRoomEnterButton](https://github.com/Guribo/UdonVoiceUtils/wiki/VoiceOverrideRoomEnterButton)
+  - [VoiceOverrideRoomExitButton](https://github.com/Guribo/UdonVoiceUtils/wiki/VoiceOverrideRoomExitButton)
 
 ## Reference
 - [Debug and Test Mode](https://github.com/Guribo/UdonVoiceUtils/wiki/Debug-and-Test-Mode)
