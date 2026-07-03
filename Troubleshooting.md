@@ -1,0 +1,32 @@
+# Troubleshooting
+
+## Errors After Installation
+
+If you see errors after adding UVU:
+
+1. You may have an incompatible UdonUtils version
+2. Remove **both** UdonVoiceUtils and UdonUtils from your project via VCC/ALCOM
+3. Add **only** UdonVoiceUtils again — this installs the latest compatible UdonUtils automatically
+
+## Something Is Not Working
+
+1. Always test with **ClientSim** in Unity editor first
+2. Check the console for errors
+   - One `AudioListener` error is expected and by design — ignore it
+3. TLP package errors highlight the offending GameObject in the hierarchy when clicked
+4. Start with the **first error** at the top — cascading errors often stem from one root cause
+5. Read the error message — usually says `<Variable> is not set`
+   - Find the script mentioned, locate the variable name, set the missing reference
+   - The missing reference is usually part of a prefab
+   - When in doubt, start fresh with a clean prefab
+
+## Occlusion Not Working
+
+1. Colliders must be on the **Environment** layer
+2. Walls need a collision surface on **both sides** to work in both directions
+   - This is the case with basic BoxColliders
+   - MeshColliders also work — see [FAQ](FAQ)
+
+## FAQ
+
+- [FAQ](FAQ)

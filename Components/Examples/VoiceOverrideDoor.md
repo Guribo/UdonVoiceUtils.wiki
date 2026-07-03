@@ -1,7 +1,7 @@
 # VoiceOverrideDoor
-`Assets/Guribo/UdonBetterAudio/Runtime/Examples/VoiceOverrideDoor.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Examples/VoiceOverrideDoor.cs`
 
-*Adds/Removes players that pass through its collider to/from a *VoiceOverrideRoom*.*
+*Adds/Removes players that pass through its collider to/from a **VoiceOverrideRoom**.*
 
 ## Overview
 
@@ -16,3 +16,7 @@ The UdonSharpbehaviour VoiceOverrideDoor is a component which
   - ...
 - can be configured to automatically leave the **VoiceOverrideRoom** as soon as the player touches its collider
   - *useful for e.g. water surfaces*
+
+## Related
+
+- [VoiceOverrideRoom](VoiceOverrideRoom) — the room this door connects to

@@ -1,17 +1,17 @@
 # Note
-> **IMPORTANT: this is an example to show of how to create custom scripts that interact with a `BetterPlayerAudioOverride`.**
+> **IMPORTANT: this is an example to show of how to create custom scripts that interact with a `PlayerAudioOverride`.**
 >
 > **You do not need to recreate it to have override zones. A working prefab you can use is already included in the Unity package!**
 ---
 
 # Overview
 
-This tutorial is an example for creating new, custom behaviours that use BetterAudio functionality.
+This tutorial is an example for creating new, custom behaviours that use UdonVoiceUtils functionality.
 
 In this tutorial you will learn how to 
-1. add BetterPlayerAudio to your world
+1. add PlayerAudioController to your world
 2. create a trigger for the voice override zone
-3. add the BetterPlayerAudioOverride to the zone
+3. add the PlayerAudioOverride to the zone
 4. make the zone affect all players in the zone
 
 # Demo
@@ -19,16 +19,18 @@ In this tutorial you will learn how to
 [Video Demo](https://youtu.be/LwmO3u5kBk0)  
 ![music](Advanced_Tutorial_1/music.png)
 
-# 1. Add BetterPlayerAudio to your world
+# 1. Add PlayerAudioController to your world
 
-1. After importing the unity package locate the BetterPlayerAudioController prefab in the content browser  
-   <br>
-   ![01](Advanced_Tutorial_1/01.png)  
-   
-2. Drag and drop it into your scene hierarchy  
-   <br>
-   > *Note: It does not matter which gameobject it is attached to, all that matters is that it is in the scene, active and enabled.*  
-   ![02](Advanced_Tutorial_1/02.png)  
+1. First, ensure **TLP_Essentials** is in your scene. Locate it at:  
+   `Packages/tlp.udonutils/Runtime/Prefabs/TLP_Essentials.prefab`  
+   Drag it into your scene hierarchy if not already present.  
+   > *Note: This prefab is required for UdonVoiceUtils to function.*
+
+2. Locate the **TLP_PlayerAudioController** prefab at:  
+   `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Core/TLP_PlayerAudioController.prefab`  
+   Drag it into your scene hierarchy.  
+   > *Note: Alternatively use **TLP_PlayerAudioCompleteWithUi** at `Packages/tlp.udonvoiceutils/Runtime/Prefabs/TLP_PlayerAudioCompleteWithUi.prefab` if you want the settings menu included.*  
+   > *It does not matter which gameobject it is attached to, all that matters is that it is in the scene, active and enabled.*
 
 # 2. Create a trigger for the voice override zone
 1. Create a new gameobject for the voice override zone, add a collider component and set it to trigger  
@@ -41,12 +43,12 @@ In this tutorial you will learn how to
    >  The easiest solutions to prevent this are to reduce the jumping height or increase the trigger height.*
    <br>
    
-# 3. Add the BetterPlayerAudioOverride to the zone
+# 3. Add the PlayerAudioOverride to the zone
 1. Add an UdonBehaviour component to the trigger gameobject  
    <br>
    ![04](Advanced_Tutorial_1/04.png)  
    
-2. Select the program source called `BetterPlayerAudioOverride`     
+2. Select the program source called `PlayerAudioOverride`     
    <br>
    ![05](Advanced_Tutorial_1/05.png)  
    ![06](Advanced_Tutorial_1/06.png)  
@@ -82,7 +84,7 @@ In this tutorial you will learn how to
    using VRC.SDKBase;
    using VRC.Udon;
    
-   namespace Guribo.UdonBetterAudio.Tutorials.VoiceOverrideZone
+   namespace TLP.UdonVoiceUtils.Tutorials.VoiceOverrideZone
    {
        public class VoiceOverrideZone : UdonSharpBehaviour
        {
@@ -105,21 +107,21 @@ In this tutorial you will learn how to
    }
    ````
 
-6. Add a public variable of type `BetterPlayerAudioOverride` to be able to add/remove players to/from it.
+6. Add a public variable of type `PlayerAudioOverride` to be able to add/remove players to/from it.
    <br>
    ````c#
-   using Guribo.UdonBetterAudio.Scripts;
+   using TLP.UdonVoiceUtils.Runtime.Core;
    ...
    
-   namespace Guribo.UdonBetterAudio.Tutorials.VoiceOverrideZone
+   namespace TLP.UdonVoiceUtils.Tutorials.VoiceOverrideZone
    {
       public class VoiceOverrideZone : UdonSharpBehaviour
       {
-         public BetterPlayerAudioOverride playerAudioOverride;
+         public PlayerAudioOverride playerAudioOverride;
          ...
    ````
    
-7. Now add each entering player to the override *(Known issue: this will currently refresh the override of all players added to the override on the `BetterPlayerAudio` controller)*
+7. Now add each entering player to the override
    > *Note: Use Utilities.IsValid(...) to make sure the objects you are dealing with are not null and are not pending destruction by unity during world leaving.
    > Not doing this can lead to unexpected behaviours when objects get disabled or destroyed.*
    ````c#
@@ -132,7 +134,7 @@ In this tutorial you will learn how to
        }
    
        // add the player to the override
-       playerAudioOverride.AffectPlayer(player);
+       playerAudioOverride.AddPlayer(player);
    }
    ````
 
@@ -148,7 +150,7 @@ In this tutorial you will learn how to
        }
    
        // remove player from the override
-       playerAudioOverride.RemoveAffectedPlayer(player);
+       playerAudioOverride.RemovePlayer(player);
    }
    ````
    
@@ -158,12 +160,13 @@ In this tutorial you will learn how to
    using UnityEngine;
    using VRC.SDKBase;
    using VRC.Udon;
+   using TLP.UdonVoiceUtils.Runtime.Core;
     
-   namespace Guribo.UdonBetterAudio.Scripts.Examples
+   namespace TLP.UdonVoiceUtils.Tutorials.VoiceOverrideZone
    {
        public class VoiceOverrideZone : UdonSharpBehaviour
        {
-           public BetterPlayerAudioOverride playerAudioOverride;
+           public PlayerAudioOverride playerAudioOverride;
    
            public override void OnPlayerTriggerEnter(VRCPlayerApi player)
            {
@@ -174,7 +177,7 @@ In this tutorial you will learn how to
                }
    
                // add the player to the override
-               playerAudioOverride.AffectPlayer(player);
+               playerAudioOverride.AddPlayer(player);
            }
    
            public override void OnPlayerTriggerExit(VRCPlayerApi player)
@@ -186,13 +189,13 @@ In this tutorial you will learn how to
                }
    
                // remove player from the override
-               playerAudioOverride.RemoveAffectedPlayer(player);
+               playerAudioOverride.RemovePlayer(player);
            }
        }
    }
    ````
    
-10. Finally assign both the `playerAudioOverride` and the `playerAudio` field  
+10. Finally assign the `playerAudioOverride` field to the PlayerAudioOverride component on your zone  
     <br>
     ![final](Advanced_Tutorial_1/final.gif)
     

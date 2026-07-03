@@ -1,7 +1,7 @@
 # VoiceOverrideRoomEnterButton
-`Assets/Guribo/UdonBetterAudio/Runtime/Examples/VoiceOverrideRoomEnterButton.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Examples/VoiceOverrideRoomEnterButton.cs`
 
-*Adds and teleports players into a *VoiceOverrideRoom*.*
+*Adds and teleports players into a **VoiceOverrideRoom**.*
 
 ## Overview
 
@@ -12,4 +12,8 @@ The UdonSharpbehaviour VoiceOverrideRoomEnterButton is a component which
     - door knob with teleportation
     - radio channel button that adds you to a virtual room (in other words e.g. a voice channel)
     - ...
-    
+
+## Related
+
+- [VoiceOverrideRoom](VoiceOverrideRoom) — the room this button connects to
+- [VoiceOverrideRoomExitButton](VoiceOverrideRoomExitButton) — the matching exit button
