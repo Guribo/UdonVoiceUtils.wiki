@@ -38,8 +38,23 @@ The [DefaultPlayerOcclusion](DefaultPlayerOcclusion) strategy checks for `AudioO
 3. If found, uses `ObstacleClarity`
 4. If not found, uses global `environmentClarity` fallback
 
+## Layer Mask Configuration
+
+The `playerOcclusionMask` field on `PlayerAudioController` determines which layers are checked by the raycast:
+
+- If the **UI layer** is in the mask, player capsules are detected (enables player occlusion)
+- If UI layer is not in the mask, only environment obstacles are detected
+
+## Occlusion Strategies
+
+| Strategy | Behavior |
+|----------|----------|
+| [DefaultPlayerOcclusion](DefaultPlayerOcclusion) | Raycast-based, supports `AudioObstacle` per-obstacle clarity |
+| [NullPlayerOcclusion](NullPlayerOcclusion) | No occlusion (passthrough) |
+
 ## See Also
 
 - [Occlusion](../Occlusion) — how occlusion works
+- [How to Set Up Occlusion](../How-to-Set-Up-Occlusion) — step-by-step setup
 - [DefaultPlayerOcclusion](DefaultPlayerOcclusion) — the raycast strategy
 - [Troubleshooting](../Troubleshooting#occlusion-not-working) — common issues

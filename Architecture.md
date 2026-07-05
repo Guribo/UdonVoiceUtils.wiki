@@ -29,6 +29,50 @@ UdonVoiceUtils has two independent audio systems running side by side:
 
 Uses an **MVC (Model-View-Controller)** pattern from `TLP.UdonUtils.Runtime.DesignPatterns.MVC`.
 
+### What Is MVC?
+
+MVC separates concerns into three roles:
+
+| Role | Responsibility | UVU Component |
+|------|---------------|---------------|
+| **Model** | Holds data, notifies listeners on change | `PlayerAudioConfigurationModel` |
+| **View** | Displays data, handles user input | `PlayerAudioView` |
+| **Controller** | Mediates between Model and View, applies business logic | `PlayerAudioController` |
+
+### How It Maps to UVU
+
+```
+PlayerAudioView (UI)  ←→  PlayerAudioController (Logic)  ←→  PlayerAudioConfigurationModel (Data)
+         ▲                           ▲
+         │                           │
+    Sliders/Toggles            Processes overrides
+    Displays current           Applies settings
+    Sends user input           Manages occlusion/channels
+```
+
+- **Model** (`PlayerAudioConfigurationModel`) — holds all audio settings (voice range, gain, occlusion, etc.). Notifies the Controller when settings change. Can be synchronized across players.
+- **View** (`PlayerAudioView`) — UI elements (sliders, toggles) that display current settings and accept user input. Sends changes to the Controller.
+- **Controller** (`PlayerAudioController`) — processes player updates, applies overrides based on priority, handles occlusion and channels. Reads from Model, updates View.
+
+### Why MVC?
+
+- **Separation of concerns** — config data (Model) is independent from UI (View). The Controller can run without the View (headless worlds, no menu).
+- **Testability** — Model and Controller can be tested independently.
+- **Reusability** — the same Model can feed multiple Views (settings menu, HUD, etc.).
+- **Sync-friendly** — Model can be synchronized across players while View stays local.
+
+### Microphone System
+
+The microphone subsystem uses the same MVC pattern:
+
+| Role | Component |
+|------|-----------|
+| Model | `MicModel` — holds `UserId` and `IsOn` state |
+| Controller | `MicController` — manages pickup/drop, activation logic |
+| View | `MicView` — mic UI display |
+
+See [PickupMicrophone](Components/Examples/PickupMicrophone) for microphone architecture details.
+
 ## Core Components
 
 ### [PlayerAudioController](Components/PlayerAudioController)

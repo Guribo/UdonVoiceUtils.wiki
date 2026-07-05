@@ -4,6 +4,7 @@
 - [Minimal Scene Setup](https://github.com/Guribo/UdonVoiceUtils/wiki/Minimal-Scene-Setup)
 - [Troubleshooting](https://github.com/Guribo/UdonVoiceUtils/wiki/Troubleshooting)
 - [FAQ](https://github.com/Guribo/UdonVoiceUtils/wiki/FAQ)
+- [Example Prefabs](https://github.com/Guribo/UdonVoiceUtils/wiki/Example-Prefabs)
 
 ## Learn
 - [Architecture](https://github.com/Guribo/UdonVoiceUtils/wiki/Architecture)
@@ -25,6 +26,7 @@
 ## Tutorials
 - [Tutorial #1: Custom Voice Override Zone](https://github.com/Guribo/UdonVoiceUtils/wiki/Tutorial-%231-How-to-create-a-voice-override-zone)
 - [Tutorial #2: Private Voice Channels](https://github.com/Guribo/UdonVoiceUtils/wiki/Tutorial-%232-Setting-up-private-voice-channels)
+- [Tutorial #3: Setting Up World Audio](https://github.com/Guribo/UdonVoiceUtils/wiki/Tutorial-%233-Setting-up-world-audio)
 
 ## Components
 - [PlayerAudioController](https://github.com/Guribo/UdonVoiceUtils/wiki/PlayerAudioController)
@@ -36,7 +38,6 @@
 - [VoiceUtils](https://github.com/Guribo/UdonVoiceUtils/wiki/VoiceUtils)
 - [IgnoredPlayers](https://github.com/Guribo/UdonVoiceUtils/wiki/IgnoredPlayers)
 - [AudioObstacle](https://github.com/Guribo/UdonVoiceUtils/wiki/AudioObstacle)
-- [AudioObstacle Reference](https://github.com/Guribo/UdonVoiceUtils/wiki/AudioObstacle-Reference)
 - [DefaultPlayerOcclusion](https://github.com/Guribo/UdonVoiceUtils/wiki/DefaultPlayerOcclusion)
 - [Privacy Channel Reference](https://github.com/Guribo/UdonVoiceUtils/wiki/Privacy-Channel-Reference)
 ### WorldAudio

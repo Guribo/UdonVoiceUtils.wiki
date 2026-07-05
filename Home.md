@@ -53,21 +53,14 @@ See [Installation](Installation) for detailed steps.
 | [WorldAudioController](Components/WorldAudioController) | Emitter update controller (importance-based) |
 | [OccludedEmitter](Components/OccludedEmitter) | Per-emitter lifecycle management |
 | [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
-| [AudioObstacle Reference](Components/AudioObstacle-Reference) | Per-obstacle occlusion config |
+| [AudioObstacle](Components/AudioObstacle) | Per-obstacle occlusion config |
 | [Privacy Channel Reference](Components/Privacy-Channel-Reference) | Channel ID behavior and limits |
 | [AdjustableGain](Components/AdjustableGain) | Synced UI slider for voice gain |
 | [DynamicPrivacy](Components/DynamicPrivacy) | Dynamic privacy channel management |
 
 ## Example Prefabs
 
-All prefabs are located at `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Examples/`:
-
-| Prefab | Purpose |
-|--------|---------|
-| VoiceOverrideTriggerZone | Zone-based voice override |
-| VoiceOverrideRoom | Synchronized room with enter/exit |
-| PickupMicrophone | Pickup that extends voice range |
-| InteractMicrophone | Microphone variants (toggle, hold) |
+All prefabs are located at `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Examples/`. See [Example Prefabs](Example-Prefabs) for full listing with components and configuration.
 
 ## Links
 
