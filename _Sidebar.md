@@ -2,7 +2,7 @@
 - [Home](https://github.com/Guribo/UdonVoiceUtils/wiki/Home)
 - [Installation](https://github.com/Guribo/UdonVoiceUtils/wiki/Installation)
 - [Minimal Scene Setup](https://github.com/Guribo/UdonVoiceUtils/wiki/Minimal-Scene-Setup)
-- [Troubleshooting](https://github.com/Guribo/UdonVoiceUtils/wiki/Troubleshooting)
+- [Troubleshooting Guide](https://github.com/Guribo/UdonVoiceUtils/wiki/Troubleshooting-Guide)
 - [FAQ](https://github.com/Guribo/UdonVoiceUtils/wiki/FAQ)
 - [Example Prefabs](https://github.com/Guribo/UdonVoiceUtils/wiki/Example-Prefabs)
 
@@ -22,6 +22,11 @@
 - [Set Up Occlusion](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-Occlusion)
 - [Set Up Voice Channels](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-Voice-Channels)
 - [Set Up Reverb](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-Reverb)
+- [Set Up Height Scaling](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-Height-Scaling)
+- [Set Up Voice Directionality](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-Voice-Directionality)
+- [Set Up Microphone](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-Microphone)
+- [Set Up WorldAudio Emitters](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-WorldAudio-Emitter)
+- [Enable Debug Mode](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Enable-Debug-Mode)
 
 ## Tutorials
 - [Tutorial #1: Custom Voice Override Zone](https://github.com/Guribo/UdonVoiceUtils/wiki/Tutorial-%231-How-to-create-a-voice-override-zone)
@@ -61,5 +66,9 @@
 
 ## Reference
 - [Debug and Test Mode](https://github.com/Guribo/UdonVoiceUtils/wiki/Debug-and-Test-Mode)
+- [Compilation Symbols](https://github.com/Guribo/UdonVoiceUtils/wiki/Compilation-Symbols-Reference)
+- [Troubleshooting Reference](https://github.com/Guribo/UdonVoiceUtils/wiki/Troubleshooting-Reference)
+- [WorldAudio Limits](https://github.com/Guribo/UdonVoiceUtils/wiki/WorldAudio-Limits-Reference)
+- [SDK Compatibility](https://github.com/Guribo/UdonVoiceUtils/wiki/SDK-Compatibility)
 - [Updating](https://github.com/Guribo/UdonVoiceUtils/wiki/Updating)
 - [Uninstall](https://github.com/Guribo/UdonVoiceUtils/wiki/Uninstall)

@@ -32,15 +32,27 @@ See [Installation](Installation) for detailed steps.
 | Architecture Overview | [Architecture](Architecture) |
 | Occlusion | [Occlusion](Occlusion) |
 | Height Scaling | [Height Scaling](Height-Scaling) |
-| Set Up Occlusion | [How to Set Up Occlusion](How-to-Set-Up-Occlusion) |
+| Voice Directionality | [Voice Directionality](Voice-Directionality) |
 | Private Voice Channels | [Private Voice Channels](Private-Voice-Channels) |
-| Set Up Voice Channels | [How to Set Up Voice Channels](How-to-Set-Up-Voice-Channels) |
 | World Audio Subsystem | [WorldAudio-Subsystem](WorldAudio-Subsystem) |
 | WorldAudio Limitations | [WorldAudio-Limitations](WorldAudio-Limitations) |
 | Audio Processing Pipeline | [Audio-Processing-Pipeline](Audio-Processing-Pipeline) |
 | Reverb in VRChat | [Reverb in VRChat](Reverb-in-VRChat) |
-| Troubleshooting | [Troubleshooting](Troubleshooting) |
+| Troubleshooting | [Troubleshooting Guide](Troubleshooting-Guide) |
 | FAQ | [FAQ](FAQ) |
+
+## How-to Guides
+
+| Task | Link |
+|------|------|
+| Set Up Occlusion | [How to Set Up Occlusion](How-to-Set-Up-Occlusion) |
+| Set Up Voice Channels | [How to Set Up Voice Channels](How-to-Set-Up-Voice-Channels) |
+| Set Up Reverb | [How to Set Up Reverb](How-to-Set-Up-Reverb) |
+| Set Up Height Scaling | [How to Set Up Height Scaling](How-to-Set-Up-Height-Scaling) |
+| Set Up Voice Directionality | [How to Set Up Voice Directionality](How-to-Set-Up-Voice-Directionality) |
+| Set Up Microphone | [How to Set Up Microphone](How-to-Set-Up-Microphone) |
+| Set Up WorldAudio Emitters | [How to Set Up WorldAudio Emitters](How-to-Set-Up-WorldAudio-Emitter) |
+| Enable Debug Mode | [How to Enable Debug Mode](How-to-Enable-Debug-Mode) |
 
 ## Component Reference
 
