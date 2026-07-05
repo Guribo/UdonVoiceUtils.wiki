@@ -1,6 +1,7 @@
 # Content
 - [Home](https://github.com/Guribo/UdonVoiceUtils/wiki/Home)
 - [Installation](https://github.com/Guribo/UdonVoiceUtils/wiki/Installation)
+- [Getting Started](https://github.com/Guribo/UdonVoiceUtils/wiki/Getting-Started)
 - [Minimal Scene Setup](https://github.com/Guribo/UdonVoiceUtils/wiki/Minimal-Scene-Setup)
 - [Troubleshooting Guide](https://github.com/Guribo/UdonVoiceUtils/wiki/Troubleshooting-Guide)
 - [FAQ](https://github.com/Guribo/UdonVoiceUtils/wiki/FAQ)

@@ -2,10 +2,9 @@
 
 ## Via VCC/ALCOM (Recommended)
 
-1. Remove **TLP UdonUtils** from your project via VCC or [ALCOM](https://vrc-get.anatawa12.com/alcom/)
-2. Go to **Edit > Project Settings > Player > Script Compilation**
-3. Remove `TLP_UDONVOICEUTILS` from the list
-4. You may also remove other `TLP_` symbols if present (debug/test mode)
+1. Remove **TLP UdonVoiceUtils** from your project via VCC or [ALCOM](https://vrc-get.anatawa12.com/alcom/)
+2. Also remove **TLP UdonUtils** and **TLP UdonAvlTree** if no other TLP package uses them
+3. VPM removes package folders and compile symbols automatically
 
 ## Manually via Filesystem
 
@@ -21,7 +20,7 @@
    ```
 3. If present, remove the same entry from `Packages/vpm-manifest.json`
 4. Go to **Edit > Project Settings > Player > Script Compilation**
-5. Remove `TLP_UDONVOICEUTILS` from the list
+5. Remove `TLP_UDONVOICEUTILS` from the list (only needed after the package folder is deleted)
 6. You may also remove other `TLP_` symbols if present
 
 ## After Uninstalling

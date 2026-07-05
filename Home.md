@@ -19,9 +19,9 @@
 1. Install via [VPM](https://guribo.github.io/TLP/) (VRChat Creator Companion or ALCOM)
 2. Add **TLP_Essentials** from `Packages/tlp.udonutils/Runtime/Prefabs/TLP_Essentials.prefab`
 3. Add **TLP_PlayerAudioController** from `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Core/TLP_PlayerAudioController.prefab`
-4. Play in editor with ClientSim enabled
+4. Test with [Build and Test](Getting-Started#test) (2 instances required for voice testing)
 
-See [Installation](Installation) for detailed steps.
+See [Getting Started](Getting-Started) for walkthrough, or [Installation](Installation) for detailed setup steps.
 
 ## Documentation
 
