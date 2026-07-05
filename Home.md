@@ -37,9 +37,15 @@ See [Getting Started](Getting-Started) for walkthrough, or [Installation](Instal
 | World Audio Subsystem | [WorldAudio-Subsystem](WorldAudio-Subsystem) |
 | WorldAudio Limitations | [WorldAudio-Limitations](WorldAudio-Limitations) |
 | Audio Processing Pipeline | [Audio-Processing-Pipeline](Audio-Processing-Pipeline) |
-| Reverb in VRChat | [Reverb in VRChat](Reverb-in-VRChat) |
 | Troubleshooting | [Troubleshooting Guide](Troubleshooting-Guide) |
 | FAQ | [FAQ](FAQ) |
+
+### Archived
+
+| Topic | Link |
+|-------|------|
+| Reverb in VRChat | [Reverb in VRChat](Reverb-in-VRChat) (historical data) |
+| Performance | [Performance](Performance) (historical benchmarks) |
 
 ## How-to Guides
 
@@ -67,6 +73,11 @@ See [Getting Started](Getting-Started) for walkthrough, or [Installation](Instal
 | [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
 | [AudioObstacle](Components/AudioObstacle) | Per-obstacle occlusion config |
 | [Privacy Channel Reference](Components/Privacy-Channel-Reference) | Channel ID behavior and limits |
+
+### Example Scripts
+
+| Script | Purpose |
+|--------|---------|
 | [AdjustableGain](Components/AdjustableGain) | Synced UI slider for voice gain |
 | [DynamicPrivacy](Components/DynamicPrivacy) | Dynamic privacy channel management |
 

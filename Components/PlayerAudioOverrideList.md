@@ -1,5 +1,5 @@
 # PlayerAudioOverrideList
-`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioOverrideList.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioOverrideList.cs`
 
 *The sorted list of PlayerAudioOverrides a single player is currently affected by.*
 

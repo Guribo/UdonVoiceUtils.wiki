@@ -1,5 +1,7 @@
 # Privacy Channel Reference
 
+> **Conceptual reference** — documents `PlayerAudioOverride` fields for privacy channels, not a standalone component.
+
 Technical reference for privacy channel configuration and behavior.
 
 ## Configuration

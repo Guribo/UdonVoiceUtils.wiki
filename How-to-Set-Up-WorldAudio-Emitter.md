@@ -67,7 +67,7 @@ Select the `TLP_WorldAudioController` and adjust if needed:
 | Field | Default | Description |
 |-------|---------|-------------|
 | Importance Updates Per Frame | `1` | Emitters to recalculate importance for per frame. Higher = more responsive, more CPU |
-| Updates Per Frame | `1` | Emitters to update per frame. Higher = more responsive, more CPU |
+| Updates Per Frame | `3` | Emitters to update per frame. Higher = more responsive, more CPU |
 | Max Active Sources | `32` | Max concurrent active emitters. Beyond this, lowest-importance emitters are culled |
 
 ## Test

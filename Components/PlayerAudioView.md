@@ -1,5 +1,5 @@
 # PlayerAudioView
-`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioView.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioView.cs`
 
 *The UI view that connects sliders and toggles to the audio configuration.*
 

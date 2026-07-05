@@ -1,6 +1,6 @@
 # DefaultPlayerOcclusion
 
-`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerOcclusion/DefaultPlayerOcclusion.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerOcclusion/DefaultPlayerOcclusion.cs`
 
 *Raycast-based occlusion strategy — the default implementation.*
 

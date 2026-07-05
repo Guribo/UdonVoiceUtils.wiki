@@ -10,7 +10,7 @@ Step-by-step guide for adding a pickupable microphone that extends voice range.
 ## Quick Setup with Prefab
 
 1. Add the `PickupMicrophone` prefab at `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Examples/PickupMicrophone.prefab`
-2. The prefab includes all required components (VRC_Pickup, PlayerAudioOverride, MicModel, MicActivation)
+2. The prefab includes all required components (VRC_Pickup, PlayerAudioOverride, MicModel, PickupMicActivation)
 3. Test immediately — pick up the object to activate the microphone
 
 ## Custom Microphone Setup

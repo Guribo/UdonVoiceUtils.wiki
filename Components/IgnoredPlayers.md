@@ -1,6 +1,6 @@
 # IgnoredPlayers
 
-`Packages/tlp.udonvoiceutils/Runtime/Core/IgnoredPlayers.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/IgnoredPlayers.cs`
 
 *Players excluded from audio processing.*
 

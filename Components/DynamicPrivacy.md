@@ -1,5 +1,7 @@
 # DynamicPrivacy
 
+> **Example script** (`Runtime/Examples/`) — not a core component. See [Example Prefabs](../Example-Prefabs) for usage.
+
 Dynamically manages privacy channels for voice communication based on player presence. Automatically adds/removes a single privacy channel ID when the local player enters or exits the monitored area, providing seamless voice privacy control.
 
 ## Important Limitation

@@ -100,7 +100,7 @@ When `DisableGameObjectWhenCulled` is enabled (default), culled emitters have th
 | Field | Default | Description |
 |-------|---------|-------------|
 | `ImportanceUpdatesPerFrame` | `1` | How many emitters to recalculate importance for each frame. Higher = more responsive, more CPU |
-| `UpdatesPerFrame` | `1` | How many emitters to update (apply effects) each frame. Higher = more responsive, more CPU |
+| `UpdatesPerFrame` | `3` | How many emitters to update (apply effects) each frame. Higher = more responsive, more CPU |
 | `MaxActiveSources` | `32` | Maximum concurrent active emitters. Beyond this, lowest-importance emitters are culled |
 
 ### OccludedEmitter Settings

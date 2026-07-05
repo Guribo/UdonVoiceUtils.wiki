@@ -1,5 +1,5 @@
 # PlayerAudioOverride
-`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioOverride.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioOverride.cs`
 
 *The customizable override that modifies audio settings for a group of players.*
 

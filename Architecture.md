@@ -82,7 +82,7 @@ The central component. Manages all player audio overrides.
 - Processes player updates (time-sliced, configurable rate)
 - Applies overrides based on priority
 - Handles occlusion, directionality, reverb, and channels
-- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioController.cs`
+- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioController.cs`
 
 ### [PlayerAudioOverride](Components/PlayerAudioOverride)
 
@@ -90,7 +90,7 @@ Per-zone or per-item audio settings. Defines how audio should behave when a play
 
 - Voice range, gain, occlusion, reverb, privacy channels
 - Priority-based — higher priority overrides lower
-- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioOverride.cs`
+- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioOverride.cs`
 
 ### [PlayerAudioOverrideList](Components/PlayerAudioOverrideList)
 
@@ -98,19 +98,19 @@ Sorted list of active overrides per player. The controller reads this list each 
 
 - Overrides are sorted by priority
 - Add/remove overrides dynamically (e.g., when entering/leaving zones)
-- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioOverrideList.cs`
+- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioOverrideList.cs`
 
 ### PlayerAudioConfigurationModel
 
 Data model holding all audio settings (voice range, gain, etc.). Shared between controller and view.
 
-- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioConfigurationModel.cs`
+- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioConfigurationModel.cs`
 
 ### [PlayerAudioView](Components/PlayerAudioView)
 
 UI view for displaying and modifying audio settings. Part of the MVC triad.
 
-- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioView.cs`
+- File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioView.cs`
 
 ## WorldAudio Subsystem
 

@@ -1,5 +1,5 @@
 # PlayerAudioController
-`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioController.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioController.cs`
 
 *The core controller that manages all player audio in the world.*
 

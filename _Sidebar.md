@@ -16,8 +16,10 @@
 - [Private Voice Channels](https://github.com/Guribo/UdonVoiceUtils/wiki/Private-Voice-Channels)
 - [WorldAudio Subsystem](https://github.com/Guribo/UdonVoiceUtils/wiki/WorldAudio-Subsystem)
 - [WorldAudio Limitations](https://github.com/Guribo/UdonVoiceUtils/wiki/WorldAudio-Limitations)
-- [Reverb in VRChat](https://github.com/Guribo/UdonVoiceUtils/wiki/Reverb-in-VRChat)
-- [Performance](https://github.com/Guribo/UdonVoiceUtils/wiki/Performance)
+
+### Archived
+- [Reverb in VRChat (Archived)](https://github.com/Guribo/UdonVoiceUtils/wiki/Reverb-in-VRChat)
+- [Performance (Archived)](https://github.com/Guribo/UdonVoiceUtils/wiki/Performance)
 
 ## How-to Guides
 - [Set Up Occlusion](https://github.com/Guribo/UdonVoiceUtils/wiki/How-to-Set-Up-Occlusion)

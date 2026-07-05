@@ -1,6 +1,6 @@
 # AudioObstacle
 
-`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerOcclusion/AudioObstacle.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerOcclusion/AudioObstacle.cs`
 
 *Defines per-obstacle occlusion properties for environment colliders.*
 

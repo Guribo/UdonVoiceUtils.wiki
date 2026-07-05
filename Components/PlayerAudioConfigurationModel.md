@@ -1,6 +1,6 @@
 # PlayerAudioConfigurationModel
 
-`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioConfigurationModel.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioConfigurationModel.cs`
 
 *Data model holding all audio settings. Part of the MVC pattern.*
 
@@ -31,19 +31,19 @@ Stores default audio configuration that applies to all players unless overridden
 
 | Field | Default | Description |
 |-------|---------|-------------|
-| `VoiceDistanceFar` | VRChat default | Max voice range |
-| `VoiceDistanceNear` | VRChat default | Near voice range |
-| `VoiceGain` | VRChat default | Voice volume |
-| `VoiceVolumetricRadius` | VRChat default | 3D audio radius |
+| `VoiceDistanceFar` | `25` | Max voice range |
+| `VoiceDistanceNear` | `0` | Near voice range |
+| `VoiceGain` | `15` | Voice volume |
+| `VoiceVolumetricRadius` | `0` | 3D audio radius |
 | `EnableVoiceLowpass` | `true` | Muffle at max range |
 
 ### Avatar Audio
 
 | Field | Default | Description |
 |-------|---------|-------------|
-| `AvatarFarRadius` | VRChat default | Max avatar audio range |
-| `AvatarNearRadius` | VRChat default | Near avatar audio range |
-| `AvatarGain` | VRChat default | Avatar audio volume |
+| `AvatarFarRadius` | `40` | Max avatar audio range |
+| `AvatarNearRadius` | `40` | Near avatar audio range |
+| `AvatarGain` | `10` | Avatar audio volume |
 | `ForceAvatarSpatialAudio` | `false` | Force 3D spatial audio |
 | `AllowAvatarCustomAudioCurves` | `true` | Allow custom rolloff curves |
 

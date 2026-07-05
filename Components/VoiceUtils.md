@@ -1,6 +1,6 @@
 # VoiceUtils
 
-`Packages/tlp.udonvoiceutils/Runtime/Core/VoiceUtils.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/VoiceUtils.cs`
 
 *Static utility methods for audio calculations.*
 

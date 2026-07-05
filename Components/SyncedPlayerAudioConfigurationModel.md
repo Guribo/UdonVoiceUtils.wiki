@@ -1,6 +1,6 @@
 # SyncedPlayerAudioConfigurationModel
 
-`Packages/tlp.udonvoiceutils/Runtime/Core/SyncedPlayerAudioConfigurationModel.cs`
+`Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/SyncedPlayerAudioConfigurationModel.cs`
 
 *Synchronized configuration model — instance master controls settings for all players.*
 
