@@ -1,8 +1,13 @@
 # Audio Processing Pipeline
 
-What happens each frame to process player audio.
+What happens each frame to process audio. Two independent systems run in parallel:
 
-## Frame Loop
+1. **PlayerAudioController** — processes player voice audio
+2. **WorldAudioController** — manages AudioSource emitters
+
+## Player Voice Pipeline
+
+### Frame Loop
 
 ```
 PostLateUpdate (every frame)
@@ -19,28 +24,28 @@ PostLateUpdate (every frame)
        └─ 5. Update AudioSources
 ```
 
-## Step-by-Step
+### Step-by-Step
 
-### 1. Get Head Positions
+#### 1. Get Head Positions
 
 - **Listener**: local player's camera position/rotation
 - **Emitter**: remote player's head tracking data
 
-### 2. Find Highest-Priority Override
+#### 2. Find Highest-Priority Override
 
 - Check the player's `PlayerAudioOverrideList`
 - `GetMaxPriority()` returns the override with highest priority
 - If no override → use global configuration
 
-### 3. Channel Check (Privacy)
+#### 3. Channel Check (Privacy)
 
 - If emitter has a private channel and listener doesn't share it → mute
 - If listener has `DisallowListeningToChannel` and emitter is outsider → mute
 - See [Private Voice Channels](Private-Voice-Channels) for details
 
-### 4. Apply Audio Settings
+#### 4. Apply Audio Settings
 
-#### Occlusion
+##### Occlusion
 
 - Raycast from listener head toward emitter head
 - 0 hits → full clarity (1.0)
@@ -48,7 +53,7 @@ PostLateUpdate (every frame)
 - 2 hits → environment dominates over player
 - See [Occlusion](Occlusion) for details
 
-#### Directionality
+##### Directionality
 
 - Dot product of head forward vectors
 - Listener facing away → reduced range
@@ -56,13 +61,13 @@ PostLateUpdate (every frame)
 - Both multiplied for final multiplier
 - See [Voice Directionality](Voice-Directionality) for details
 
-#### Combined Multiplier
+##### Combined Multiplier
 
 ```
 relativeAudioRange = occlusionClarity × directionalityMultiplier
 ```
 
-#### Voice Range Reduction
+##### Voice Range Reduction
 
 ```
 voiceDistanceFar × heightMultiplier × relativeAudioRange
@@ -71,17 +76,17 @@ voiceDistanceNear × heightMultiplier × relativeAudioRange
 
 Applied via `VRCPlayerApi.SetVoiceDistanceFar()` and `SetVoiceDistanceNear()`.
 
-#### Avatar Audio Range Reduction
+##### Avatar Audio Range Reduction
 
 Same calculation for avatar audio sources (footsteps, animations, etc.).
 
-### 5. Update AudioSources
+#### 5. Update AudioSources
 
 - `SetVoiceGain()`, `SetVoiceVolumetricRadius()`
 - Avatar audio: `SetAvatarAudioGain()`, `SetAvatarAudioDistanceFar()`, etc.
 - Reverb filter applied if configured
 
-## Time-Sliced Processing
+### Time-Sliced Processing
 
 Not all players are updated every frame. `PlayerUpdateRate` controls how many:
 
@@ -94,7 +99,71 @@ Not all players are updated every frame. `PlayerUpdateRate` controls how many:
 
 Lower rate = better performance, less responsive. Higher rate = more responsive, more CPU.
 
+## World Audio Pipeline
+
+Manages AudioSource emitters (music, ambient, sound effects) via importance-based prioritization.
+
+See [WorldAudio-Subsystem](WorldAudio-Subsystem) for full details.
+
+### Frame Loop
+
+```
+PostLateUpdate (every frame)
+  ├─ 1. Rebuild registry if emitters changed
+  ├─ 2. Recalculate importance (time-sliced)
+  │    └─ For each emitter in batch:
+  │         └─ RefreshInTree → AVL tree re-sort
+  └─ 3. Update emitters (partition-based time-sliced)
+       └─ For each emitter in batch:
+            ├─ a. Privacy channel check
+            ├─ b. Occlusion clarity (raycast)
+            ├─ c. Culling (if beyond MaxActiveSources)
+            └─ d. Apply reverb + lowpass filters
+```
+
+### Step-by-Step
+
+#### 1. Rebuild Registry
+
+When `EmitterRegistry.NeedsRebuild` is true (emitter added/removed):
+- Rebuild `Emitters[]` array from dictionary
+- Reinitialize partitions and update scheduler
+
+#### 2. Importance Recalculation
+
+Each frame, recalculate importance for `ImportanceUpdatesPerFrame` emitters:
+- Calculate importance based on distance, volume, priority, rolloff mode
+- Remove from AVL tree, re-add with updated score
+- Privacy-culled emitters are pushed behind the `MaxActiveSources` boundary
+
+#### 3. Emitter Updates
+
+Each frame, update `UpdatesPerFrame` emitters via partition cursor:
+
+| Step | Description |
+|------|-------------|
+| Privacy check | Is this emitter audible to the local player? |
+| Occlusion | Raycast from listener to emitter, calculate clarity |
+| Culling | If emitter index ≥ `MaxActiveSources`, suspend it |
+| Apply effects | Update reverb, lowpass filter, spatial blend |
+
+### Partition-Based Time-Slicing
+
+Emitters are divided into partitions with exponential bucket sizes:
+
+```
+Partition 0: [1 emitter]     ← highest priority, updates every frame
+Partition 1: [4 emitters]    ← updates frequently
+Partition 2: [16 emitters]   ← updates less often
+```
+
+Configure via `PartitionState`:
+- `Partitions` (1–10) — number of buckets
+- `PartitionGrowthFactor` (2–6) — size multiplier between partitions
+
 ## See Also
 
 - [Architecture](Architecture) — component overview
-- [PlayerAudioController](Components/PlayerAudioController) — full API reference
+- [WorldAudio-Subsystem](WorldAudio-Subsystem) — importance-based emitter management
+- [PlayerAudioController](Components/PlayerAudioController) — player voice controller
+- [WorldAudioController](Components/WorldAudioController) — emitter update controller

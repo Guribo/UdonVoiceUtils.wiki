@@ -1,12 +1,16 @@
 # Occlusion
 
-Occlusion muffles audio when obstacles (walls, buildings, other players) are between the listener and the speaker.
+*How occlusion works and why it muffles audio.*
+
+## What Is Occlusion?
+
+Occlusion muffles audio when obstacles (walls, buildings, other players) are between the listener and the speaker. This creates realistic audio — voices sound quieter when someone is behind a wall.
 
 ## How It Works
 
 The system uses **raycasting** from the listener's head toward the emitter's head. Hits along the ray determine how much audio is muffled.
 
-### Raycast Logic (DefaultPlayerOcclusion)
+### Raycast Logic
 
 | Hits | Meaning | Result |
 |------|---------|--------|
@@ -16,48 +20,21 @@ The system uses **raycasting** from the listener's head toward the emitter's hea
 
 ### Environment vs Player Occlusion
 
-- **Environment occlusion**: walls, buildings, floors — uses `AudioObstacle` clarity or global `environmentClarity` fallback
+- **Environment occlusion**: walls, buildings, floors — uses `AudioObstacle` clarity or global fallback
 - **Player occlusion**: other players standing between listener and emitter — uses `playerClarity` setting
 - **Environment dominates**: when any environment hit exists, player occlusion is ignored
 
-## AudioObstacle Component
+This means a wall always takes precedence over a player blocking the sound path.
 
-Attach to environment colliders to define per-obstacle occlusion.
-
-| Field | Default | Description |
-|-------|---------|-------------|
-| `ObstacleClarity` | `1.0` | 0 = fully blocks sound, 1 = fully transparent |
-
-See [AudioObstacle](Components/AudioObstacle) for full details.
-
-File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerOcclusion/AudioObstacle.cs`
-
-### Setup
-
-1. Add `AudioObstacle` component to a collider
-2. Set `ObstacleClarity` (0-1)
-3. Ensure collider is on the **Environment** layer
-
-## Layer Mask
-
-The `playerOcclusionMask` determines which layers are checked by the raycast:
-
-- If the **UI layer** is in the mask, player capsules are detected (enables player occlusion)
-- If UI layer is not in the mask, only environment obstacles are detected
-
-## Strategies
+## Occlusion Strategies
 
 | Strategy | Behavior |
 |----------|----------|
-| [DefaultPlayerOcclusion](Components/DefaultPlayerOcclusion) | Raycast-based, AudioObstacle support |
-| NullPlayerOcclusion | No occlusion (passthrough) |
+| `DefaultPlayerOcclusion` | Raycast-based, supports `AudioObstacle` per-obstacle clarity |
+| `NullPlayerOcclusion` | No occlusion (passthrough) — useful for testing or worlds that don't need occlusion |
 
-## Requirements
+## See Also
 
-- Colliders on **Environment** layer
-- Walls need collision surface on **both sides** (works in both directions)
-- MeshColliders supported
-
-## Troubleshooting
-
-See [Troubleshooting](Troubleshooting#occlusion-not-working) for common issues.
+- [AudioObstacle Reference](Components/AudioObstacle-Reference) — per-obstacle configuration
+- [How to Set Up Occlusion](How-to-Set-Up-Occlusion) — step-by-step setup guide
+- [DefaultPlayerOcclusion](Components/DefaultPlayerOcclusion) — raycast strategy details

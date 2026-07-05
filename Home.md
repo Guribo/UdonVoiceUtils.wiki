@@ -12,6 +12,7 @@
 - **Private channels** — create unlimited private voice channels
 - **Microphone pickups** — extend voice range with pickupable microphones
 - **Height scaling** — adjust voice range based on avatar height
+- **World audio management** — importance-based emitter culling, reverb, and privacy for scene audio sources
 
 ## Getting Started
 
@@ -30,7 +31,13 @@ See [Installation](Installation) for detailed steps.
 | Minimal Scene Setup | [Minimal Scene Setup](Minimal-Scene-Setup) |
 | Architecture Overview | [Architecture](Architecture) |
 | Occlusion | [Occlusion](Occlusion) |
+| Height Scaling | [Height Scaling](Height-Scaling) |
+| Set Up Occlusion | [How to Set Up Occlusion](How-to-Set-Up-Occlusion) |
 | Private Voice Channels | [Private Voice Channels](Private-Voice-Channels) |
+| Set Up Voice Channels | [How to Set Up Voice Channels](How-to-Set-Up-Voice-Channels) |
+| World Audio Subsystem | [WorldAudio-Subsystem](WorldAudio-Subsystem) |
+| WorldAudio Limitations | [WorldAudio-Limitations](WorldAudio-Limitations) |
+| Audio Processing Pipeline | [Audio-Processing-Pipeline](Audio-Processing-Pipeline) |
 | Reverb in VRChat | [Reverb in VRChat](Reverb-in-VRChat) |
 | Troubleshooting | [Troubleshooting](Troubleshooting) |
 | FAQ | [FAQ](FAQ) |
@@ -43,6 +50,13 @@ See [Installation](Installation) for detailed steps.
 | [PlayerAudioOverride](Components/PlayerAudioOverride) | Per-zone override settings |
 | [PlayerAudioOverrideList](Components/PlayerAudioOverrideList) | Sorted list of overrides per player |
 | [PlayerAudioView](Components/PlayerAudioView) | UI view for audio settings |
+| [WorldAudioController](Components/WorldAudioController) | Emitter update controller (importance-based) |
+| [OccludedEmitter](Components/OccludedEmitter) | Per-emitter lifecycle management |
+| [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
+| [AudioObstacle Reference](Components/AudioObstacle-Reference) | Per-obstacle occlusion config |
+| [Privacy Channel Reference](Components/Privacy-Channel-Reference) | Channel ID behavior and limits |
+| [AdjustableGain](Components/AdjustableGain) | Synced UI slider for voice gain |
+| [DynamicPrivacy](Components/DynamicPrivacy) | Dynamic privacy channel management |
 
 ## Example Prefabs
 

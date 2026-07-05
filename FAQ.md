@@ -19,7 +19,7 @@ In `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Examples`:
 - **VoiceOverrideRoom** — room with enter/exit
 - **PickupMicrophone** — mic pickup item
 
-See [Private Voice Channels](Private-Voice-Channels) for setup guide.
+See [How to Set Up Voice Channels](How-to-Set-Up-Voice-Channels) for setup guide.
 
 ## What VRChat SDK version do I need?
 

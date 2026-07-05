@@ -2,15 +2,32 @@
 
 ## Overview
 
-UdonVoiceUtils uses an **MVC (Model-View-Controller)** pattern from `TLP.UdonUtils.Runtime.DesignPatterns.MVC`.
+UdonVoiceUtils has two independent audio systems running side by side:
+
+1. **PlayerAudioController** — manages player voice audio (VRCPlayerApi-based). Runs independently.
+2. **WorldAudioController** — manages AudioSource emitters in the scene (importance-based). Reads config from PlayerAudioController.
 
 ```
-PlayerAudioView (View)
-       ↕
-PlayerAudioController (Controller)
-       ↕
-PlayerAudioConfigurationModel (Model)
+┌─────────────────────────────────────┐  ┌─────────────────────────────────────┐
+│   PlayerAudioController             │  │   WorldAudioController              │
+│   (Player Voice)                    │  │   (AudioSource Emitters)            │
+│                                     │  │                                     │
+│   MVC Pattern:                      │  │   Importance-Based:                 │
+│   View ←→ Controller ←→ Model      │  │   Registry → Tree → Partitions      │
+│                                     │  │                                     │
+│   • VRCPlayerApi-based              │  │   • AudioSource-based               │
+│   • Time-sliced player updates      │  │   • Time-sliced emitter updates     │
+│   • Overrides, occlusion, channels  │  │   • Culling, reverb, channels       │
+│   • Runs independently              │  │   • Reads config from PAC           │
+└─────────────────────────────────────┘  └─────────────────────────────────────┘
+              ▲                                    │
+              │                                    │
+              └──── reads config + override ───────┘
 ```
+
+## PlayerAudioController (MVC)
+
+Uses an **MVC (Model-View-Controller)** pattern from `TLP.UdonUtils.Runtime.DesignPatterns.MVC`.
 
 ## Core Components
 
@@ -51,6 +68,32 @@ UI view for displaying and modifying audio settings. Part of the MVC triad.
 
 - File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudioView.cs`
 
+## WorldAudio Subsystem
+
+Importance-based management of AudioSource emitters in the scene. See [WorldAudio-Subsystem](WorldAudio-Subsystem) for full details.
+
+### [WorldAudioController](Components/WorldAudioController)
+
+Core controller driving the emitter update loop. Recalculates importance and updates a subset of emitters per frame.
+
+- File: `Packages/tlp.udonvoiceutils/Runtime/Core/WorldAudio/WorldAudioController.cs`
+
+### [OccludedEmitter](Components/OccludedEmitter)
+
+Per-emitter lifecycle controller. Manages importance, reverb, culling, and privacy gating.
+
+- File: `Packages/tlp.udonvoiceutils/Runtime/Core/WorldAudio/OccludedEmitter.cs`
+
+### Supporting Components
+
+| Component | Purpose |
+|-----------|---------|
+| [EmitterRegistry](Components/EmitterRegistry) | Tracks active emitters |
+| [PartitionState](Components/PartitionState) | Partition configuration |
+| [PartitionCursor](Components/PartitionCursor) | Round-robin iteration |
+| [ReverbController](Components/ReverbController) | Reverb/lowpass per emitter |
+| [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
+
 ## Subsystems
 
 ### Occlusion
@@ -75,6 +118,8 @@ Groups of players who can hear each other but not others. Used for private rooms
 
 ## Data Flow
 
+### Player Voice (PlayerAudioController)
+
 ```
 1. Player enters zone → AddOverride() called on PlayerAudioOverrideList
 2. Each frame → PlayerAudioController processes time-sliced player updates
@@ -82,6 +127,20 @@ Groups of players who can hear each other but not others. Used for private rooms
 4. Apply override settings (voice range, gain, occlusion, etc.)
 5. Handle occlusion via PlayerOcclusionStrategy
 6. Player leaves zone → RemoveOverride() called
+```
+
+### World Audio (WorldAudioController)
+
+```
+1. Emitter starts → OccludedEmitter registers with EmitterRegistry
+2. Each frame → WorldAudioController rebuilds registry if dirty
+3. Recalculate importance for subset of emitters ( AVL tree sort )
+4. Update subset of emitters (partition-based time-slicing):
+   a. Privacy channel check
+   b. Occlusion clarity (raycast)
+   c. Culling (if beyond MaxActiveSources)
+   d. Apply reverb and lowpass filters
+5. Emitter destroyed → unregisters from EmitterRegistry
 ```
 
 ## Prefab Structure

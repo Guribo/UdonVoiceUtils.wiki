@@ -31,4 +31,4 @@ From here you can:
 ## Next Steps
 
 - [Tutorial #1: Voice Override Zone](Tutorial-#1-How-to-create-a-voice-override-zone) — create your first override
-- [Private Voice Channels](Private-Voice-Channels) — set up audio zones
+- [How to Set Up Voice Channels](How-to-Set-Up-Voice-Channels) — set up audio zones
