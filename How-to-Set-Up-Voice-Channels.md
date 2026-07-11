@@ -40,4 +40,4 @@ You can add/remove players from privacy channels using your own UdonSharpBehavio
 ## See Also
 
 - [Private Voice Channels](Private-Voice-Channels) — explanation of how channels work
-- [Privacy Channel Reference](Components/Privacy-Channel-Reference) — technical reference
+- [Privacy Channel Reference](Privacy-Channel-Reference) — technical reference

@@ -27,7 +27,7 @@ Set different height curves per zone — e.g., height matters on stage, not in a
 |-------|------|---------|
 | `HeightToVoiceCorrelation` | `AnimationCurve` | Constant (0-25m, 1.0) |
 
-See [PlayerAudioOverride](Components/PlayerAudioOverride) for field details.
+See [PlayerAudioOverride](PlayerAudioOverride) for field details.
 
 ### Global (PlayerAudioConfigurationModel)
 
@@ -37,7 +37,7 @@ Set the default height curve for all zones.
 |-------|------|---------|
 | `HeightToVoiceCorrelation` | `AnimationCurve` | Constant (0-25m, 1.0) |
 
-See [PlayerAudioConfigurationModel](Components/PlayerAudioConfigurationModel) for field details.
+See [PlayerAudioConfigurationModel](PlayerAudioConfigurationModel) for field details.
 
 ## Curve Examples
 
@@ -63,6 +63,6 @@ See [PlayerAudioConfigurationModel](Components/PlayerAudioConfigurationModel) fo
 ## See Also
 
 - [Voice Directionality](Voice-Directionality) — another range modifier (head rotation)
-- [PlayerAudioOverride](Components/PlayerAudioOverride) — per-zone settings
+- [PlayerAudioOverride](PlayerAudioOverride) — per-zone settings
 - [Architecture](Architecture) — how height scaling fits in the update loop
 - [Player Avatar Scaling](https://creators.vrchat.com/worlds/udon/players/player-avatar-scaling/) — VRChat official docs on avatar height limits

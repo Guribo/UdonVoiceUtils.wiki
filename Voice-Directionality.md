@@ -37,19 +37,19 @@ The effect is continuous — the range scales smoothly based on the angle betwee
 
 Set different directionality per zone — e.g., strong directionality on stage, none in lounge.
 
-See [PlayerAudioOverride](Components/PlayerAudioOverride) for field details.
+See [PlayerAudioOverride](PlayerAudioOverride) for field details.
 
 ### Global (PlayerAudioConfigurationModel)
 
 Set default directionality for all zones.
 
-See [PlayerAudioConfigurationModel](Components/PlayerAudioConfigurationModel) for field details.
+See [PlayerAudioConfigurationModel](PlayerAudioConfigurationModel) for field details.
 
 ### Via UI (PlayerAudioView)
 
 Sliders for both settings in the settings menu.
 
-See [PlayerAudioView](Components/PlayerAudioView) for UI details.
+See [PlayerAudioView](PlayerAudioView) for UI details.
 
 ## Use Cases
 
@@ -60,4 +60,4 @@ See [PlayerAudioView](Components/PlayerAudioView) for UI details.
 ## See Also
 
 - [Architecture](Architecture) — how directionality fits in the update loop
-- [PlayerAudioOverride](Components/PlayerAudioOverride) — per-zone settings
+- [PlayerAudioOverride](PlayerAudioOverride) — per-zone settings

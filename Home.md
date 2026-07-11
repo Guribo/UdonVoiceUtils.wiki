@@ -64,22 +64,22 @@ See [Getting Started](Getting-Started) for walkthrough, or [Installation](Instal
 
 | Component | Purpose |
 |-----------|---------|
-| [PlayerAudioController](Components/PlayerAudioController) | Core controller — manages all player audio |
-| [PlayerAudioOverride](Components/PlayerAudioOverride) | Per-zone override settings |
-| [PlayerAudioOverrideList](Components/PlayerAudioOverrideList) | Sorted list of overrides per player |
-| [PlayerAudioView](Components/PlayerAudioView) | UI view for audio settings |
-| [WorldAudioController](Components/WorldAudioController) | Emitter update controller (importance-based) |
-| [OccludedEmitter](Components/OccludedEmitter) | Per-emitter lifecycle management |
-| [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
-| [AudioObstacle](Components/AudioObstacle) | Per-obstacle occlusion config |
-| [Privacy Channel Reference](Components/Privacy-Channel-Reference) | Channel ID behavior and limits |
+| [PlayerAudioController](PlayerAudioController) | Core controller — manages all player audio |
+| [PlayerAudioOverride](PlayerAudioOverride) | Per-zone override settings |
+| [PlayerAudioOverrideList](PlayerAudioOverrideList) | Sorted list of overrides per player |
+| [PlayerAudioView](PlayerAudioView) | UI view for audio settings |
+| [WorldAudioController](WorldAudioController) | Emitter update controller (importance-based) |
+| [OccludedEmitter](OccludedEmitter) | Per-emitter lifecycle management |
+| [AudioSourceStateController](AudioSourceStateController) | Play/pause/cull state machine |
+| [AudioObstacle](AudioObstacle) | Per-obstacle occlusion config |
+| [Privacy Channel Reference](Privacy-Channel-Reference) | Channel ID behavior and limits |
 
 ### Example Scripts
 
 | Script | Purpose |
 |--------|---------|
-| [AdjustableGain](Components/AdjustableGain) | Synced UI slider for voice gain |
-| [DynamicPrivacy](Components/DynamicPrivacy) | Dynamic privacy channel management |
+| [AdjustableGain](AdjustableGain) | Synced UI slider for voice gain |
+| [DynamicPrivacy](DynamicPrivacy) | Dynamic privacy channel management |
 
 ## Example Prefabs
 

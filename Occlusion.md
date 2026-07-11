@@ -37,6 +37,6 @@ This means a wall always takes precedence over a player blocking the sound path.
 
 ## See Also
 
-- [AudioObstacle](Components/AudioObstacle) — per-obstacle configuration
+- [AudioObstacle](AudioObstacle) — per-obstacle configuration
 - [How to Set Up Occlusion](How-to-Set-Up-Occlusion) — step-by-step setup guide
-- [DefaultPlayerOcclusion](Components/DefaultPlayerOcclusion) — raycast strategy details
+- [DefaultPlayerOcclusion](DefaultPlayerOcclusion) — raycast strategy details

@@ -127,16 +127,16 @@ If you need to control an AudioSource directly, do not attach `OccludedEmitter` 
 
 | Component | Purpose |
 |-----------|---------|
-| [WorldAudioController](Components/WorldAudioController) | Core controller — drives the update loop |
-| [OccludedEmitter](Components/OccludedEmitter) | Per-emitter lifecycle management |
-| [EmitterRegistry](Components/EmitterRegistry) | Tracks active emitters |
-| [PartitionState](Components/PartitionState) | Partition configuration |
-| [PartitionCursor](Components/PartitionCursor) | Round-robin iteration |
-| [ReverbController](Components/ReverbController) | Reverb/lowpass per emitter |
-| [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
+| [WorldAudioController](WorldAudioController) | Core controller — drives the update loop |
+| [OccludedEmitter](OccludedEmitter) | Per-emitter lifecycle management |
+| [EmitterRegistry](EmitterRegistry) | Tracks active emitters |
+| [PartitionState](PartitionState) | Partition configuration |
+| [PartitionCursor](PartitionCursor) | Round-robin iteration |
+| [ReverbController](ReverbController) | Reverb/lowpass per emitter |
+| [AudioSourceStateController](AudioSourceStateController) | Play/pause/cull state machine |
 
 ## See Also
 
-- [PlayerAudioController](Components/PlayerAudioController) — the player voice system (runs independently)
+- [PlayerAudioController](PlayerAudioController) — the player voice system (runs independently)
 - [Audio Processing Pipeline](Audio-Processing-Pipeline) — how player voice is processed
 - [Occlusion](Occlusion) — how raycast-based occlusion works for both systems

@@ -34,5 +34,5 @@ VRChat imposes platform limits on active audio sources. See [WorldAudio Limits R
 
 - [WorldAudio Limits Reference](WorldAudio-Limits-Reference) — technical reference for all limits
 - [WorldAudio-Subsystem](WorldAudio-Subsystem) — full system details
-- [WorldAudioController](Components/WorldAudioController) — controller settings
-- [OccludedEmitter](Components/OccludedEmitter) — per-emitter lifecycle
+- [WorldAudioController](WorldAudioController) — controller settings
+- [OccludedEmitter](OccludedEmitter) — per-emitter lifecycle

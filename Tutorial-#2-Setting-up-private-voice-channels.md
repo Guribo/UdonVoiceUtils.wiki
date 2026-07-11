@@ -98,6 +98,6 @@ See [Private Voice Channels](Private-Voice-Channels) for full reference.
 ## See Also
 
 - [Private Voice Channels](Private-Voice-Channels) — explanation of how channels work
-- [Privacy Channel Reference](Components/Privacy-Channel-Reference) — technical reference
+- [Privacy Channel Reference](Privacy-Channel-Reference) — technical reference
 - [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) — custom override zones with code
 - [Architecture](Architecture) — how channels fit in the update loop

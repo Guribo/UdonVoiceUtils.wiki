@@ -72,6 +72,6 @@ Select the `ReverbController` component on the same GameObject:
 
 ## See Also
 
-- [ReverbController](Components/ReverbController) — emitter reverb internals (advanced)
-- [PlayerAudioOverride](Components/PlayerAudioOverride) — per-zone reverb settings
+- [ReverbController](ReverbController) — emitter reverb internals (advanced)
+- [PlayerAudioOverride](PlayerAudioOverride) — per-zone reverb settings
 - [WorldAudio-Subsystem](WorldAudio-Subsystem) — how emitter updates work

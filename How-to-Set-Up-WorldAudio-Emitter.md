@@ -102,6 +102,6 @@ See [Troubleshooting Reference](Troubleshooting-Reference#worldaudio-not-working
 
 - [WorldAudio-Subsystem](WorldAudio-Subsystem) — how the system works
 - [WorldAudio-Limitations](WorldAudio-Limitations) — AVPro incompatibility, direct control restrictions
-- [OccludedEmitter](Components/OccludedEmitter) — per-emitter configuration
-- [WorldAudioController](Components/WorldAudioController) — controller settings
+- [OccludedEmitter](OccludedEmitter) — per-emitter configuration
+- [WorldAudioController](WorldAudioController) — controller settings
 - [How to Set Up Reverb](How-to-Set-Up-Reverb) — emitter reverb configuration

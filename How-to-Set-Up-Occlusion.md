@@ -52,4 +52,4 @@ See [Troubleshooting](Troubleshooting-Guide#occlusion-not-working) for more issu
 ## See Also
 
 - [Occlusion](Occlusion) — how occlusion works
-- [AudioObstacle](Components/AudioObstacle) — per-obstacle configuration
+- [AudioObstacle](AudioObstacle) — per-obstacle configuration

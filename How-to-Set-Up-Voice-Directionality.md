@@ -52,4 +52,4 @@ Step-by-step guide for making head rotation affect voice range in your world.
 
 - [Voice Directionality](Voice-Directionality) — explanation of how directionality works
 - [Height Scaling](Height-Scaling) — another range modifier (avatar height)
-- [PlayerAudioOverride](Components/PlayerAudioOverride) — per-zone settings
+- [PlayerAudioOverride](PlayerAudioOverride) — per-zone settings

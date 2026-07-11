@@ -71,11 +71,11 @@ The microphone subsystem uses the same MVC pattern:
 | Controller | `MicController` — activation logic (pickup/drop handled by `PickupMicrophone`) |
 | View | `MicView` — mic UI display |
 
-See [PickupMicrophone](Components/Examples/PickupMicrophone) for microphone architecture details.
+See [PickupMicrophone](Examples/PickupMicrophone) for microphone architecture details.
 
 ## Core Components
 
-### [PlayerAudioController](Components/PlayerAudioController)
+### [PlayerAudioController](PlayerAudioController)
 
 The central component. Manages all player audio overrides.
 
@@ -84,7 +84,7 @@ The central component. Manages all player audio overrides.
 - Handles occlusion, directionality, reverb, and channels
 - File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioController.cs`
 
-### [PlayerAudioOverride](Components/PlayerAudioOverride)
+### [PlayerAudioOverride](PlayerAudioOverride)
 
 Per-zone or per-item audio settings. Defines how audio should behave when a player is in a specific area or holding a specific item.
 
@@ -92,7 +92,7 @@ Per-zone or per-item audio settings. Defines how audio should behave when a play
 - Priority-based — higher priority overrides lower
 - File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioOverride.cs`
 
-### [PlayerAudioOverrideList](Components/PlayerAudioOverrideList)
+### [PlayerAudioOverrideList](PlayerAudioOverrideList)
 
 Sorted list of active overrides per player. The controller reads this list each frame to determine which override applies.
 
@@ -106,7 +106,7 @@ Data model holding all audio settings (voice range, gain, etc.). Shared between 
 
 - File: `Packages/tlp.udonvoiceutils/Runtime/Core/PlayerAudio/PlayerAudioConfigurationModel.cs`
 
-### [PlayerAudioView](Components/PlayerAudioView)
+### [PlayerAudioView](PlayerAudioView)
 
 UI view for displaying and modifying audio settings. Part of the MVC triad.
 
@@ -116,13 +116,13 @@ UI view for displaying and modifying audio settings. Part of the MVC triad.
 
 Importance-based management of AudioSource emitters in the scene. See [WorldAudio-Subsystem](WorldAudio-Subsystem) for full details.
 
-### [WorldAudioController](Components/WorldAudioController)
+### [WorldAudioController](WorldAudioController)
 
 Core controller driving the emitter update loop. Recalculates importance and updates a subset of emitters per frame.
 
 - File: `Packages/tlp.udonvoiceutils/Runtime/Core/WorldAudio/WorldAudioController.cs`
 
-### [OccludedEmitter](Components/OccludedEmitter)
+### [OccludedEmitter](OccludedEmitter)
 
 Per-emitter lifecycle controller. Manages importance, reverb, culling, and privacy gating.
 
@@ -132,11 +132,11 @@ Per-emitter lifecycle controller. Manages importance, reverb, culling, and priva
 
 | Component | Purpose |
 |-----------|---------|
-| [EmitterRegistry](Components/EmitterRegistry) | Tracks active emitters |
-| [PartitionState](Components/PartitionState) | Partition configuration |
-| [PartitionCursor](Components/PartitionCursor) | Round-robin iteration |
-| [ReverbController](Components/ReverbController) | Reverb/lowpass per emitter |
-| [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
+| [EmitterRegistry](EmitterRegistry) | Tracks active emitters |
+| [PartitionState](PartitionState) | Partition configuration |
+| [PartitionCursor](PartitionCursor) | Round-robin iteration |
+| [ReverbController](ReverbController) | Reverb/lowpass per emitter |
+| [AudioSourceStateController](AudioSourceStateController) | Play/pause/cull state machine |
 
 ## Subsystems
 
@@ -206,9 +206,9 @@ TLP_Essentials (prefab, from tlp.udonutils dependency)
 
 | Prefab | Purpose | See Also |
 |--------|---------|----------|
-| [VoiceOverrideTriggerZone](Components/Examples/VoiceOverrideTriggerZone) | Zone-based override (trigger enter/exit) | [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) |
-| [VoiceOverrideRoom](Components/Examples/VoiceOverrideRoom) | Room with door/button enter/exit | [Private Voice Channels](Private-Voice-Channels) |
-| [VoiceOverrideDoor](Components/Examples/VoiceOverrideDoor) | Door-based room enter/exit | [VoiceOverrideRoom](Components/Examples/VoiceOverrideRoom) |
-| [VoiceOverrideRoomEnterButton](Components/Examples/VoiceOverrideRoomEnterButton) | Button-based room enter | [VoiceOverrideRoom](Components/Examples/VoiceOverrideRoom) |
-| [VoiceOverrideRoomExitButton](Components/Examples/VoiceOverrideRoomExitButton) | Button-based room exit | [VoiceOverrideRoom](Components/Examples/VoiceOverrideRoom) |
-| [PickupMicrophone](Components/Examples/PickupMicrophone) | Microphone pickup item (MVC: MicModel/MicController/MicView) | |
+| [VoiceOverrideTriggerZone](Examples/VoiceOverrideTriggerZone) | Zone-based override (trigger enter/exit) | [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) |
+| [VoiceOverrideRoom](Examples/VoiceOverrideRoom) | Room with door/button enter/exit | [Private Voice Channels](Private-Voice-Channels) |
+| [VoiceOverrideDoor](Examples/VoiceOverrideDoor) | Door-based room enter/exit | [VoiceOverrideRoom](Examples/VoiceOverrideRoom) |
+| [VoiceOverrideRoomEnterButton](Examples/VoiceOverrideRoomEnterButton) | Button-based room enter | [VoiceOverrideRoom](Examples/VoiceOverrideRoom) |
+| [VoiceOverrideRoomExitButton](Examples/VoiceOverrideRoomExitButton) | Button-based room exit | [VoiceOverrideRoom](Examples/VoiceOverrideRoom) |
+| [PickupMicrophone](Examples/PickupMicrophone) | Microphone pickup item (MVC: MicModel/MicController/MicView) | |

@@ -165,5 +165,5 @@ Configure via `PartitionState`:
 
 - [Architecture](Architecture) — component overview
 - [WorldAudio-Subsystem](WorldAudio-Subsystem) — importance-based emitter management
-- [PlayerAudioController](Components/PlayerAudioController) — player voice controller
-- [WorldAudioController](Components/WorldAudioController) — emitter update controller
+- [PlayerAudioController](PlayerAudioController) — player voice controller
+- [WorldAudioController](WorldAudioController) — emitter update controller

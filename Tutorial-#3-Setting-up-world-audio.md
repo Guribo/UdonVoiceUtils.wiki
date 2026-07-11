@@ -139,7 +139,7 @@ Repeat steps 2-4 for each AudioSource you want managed:
 
 - [WorldAudio-Subsystem](WorldAudio-Subsystem) — how the system works
 - [WorldAudio-Limitations](WorldAudio-Limitations) — AVPro incompatibility, direct control restrictions
-- [OccludedEmitter](Components/OccludedEmitter) — per-emitter configuration
-- [WorldAudioController](Components/WorldAudioController) — controller settings
+- [OccludedEmitter](OccludedEmitter) — per-emitter configuration
+- [WorldAudioController](WorldAudioController) — controller settings
 - [How to Set Up Reverb](How-to-Set-Up-Reverb) — emitter reverb configuration
 - [Troubleshooting](Troubleshooting#worldaudio-not-working) — common WorldAudio issues

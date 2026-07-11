@@ -49,4 +49,4 @@ Once an `AudioSource` is registered with WorldAudio, you **cannot** control it d
 
 - [WorldAudio Limitations](WorldAudio-Limitations) — explanation of why these limits exist
 - [WorldAudio-Subsystem](WorldAudio-Subsystem) — full system details
-- [WorldAudioController](Components/WorldAudioController) — controller settings
+- [WorldAudioController](WorldAudioController) — controller settings

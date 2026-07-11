@@ -56,4 +56,4 @@ Step-by-step guide for making avatar height affect voice range in your world.
 
 - [Height Scaling](Height-Scaling) — explanation of how height scaling works
 - [Voice Directionality](Voice-Directionality) — another range modifier (head rotation)
-- [PlayerAudioOverride](Components/PlayerAudioOverride) — per-zone settings
+- [PlayerAudioOverride](PlayerAudioOverride) — per-zone settings

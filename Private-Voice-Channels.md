@@ -52,10 +52,10 @@ Each `PlayerAudioOverride` has additional fields that control channel behavior:
 - **`DisallowListeningToChannel`** — when `true`, prevents the local player from hearing others in the same channel
 - **`AdditionalPrivacyChannelIds`** — extra channel IDs this override listens to (allows one override to participate in multiple channels)
 
-See [Privacy Channel Reference](Components/Privacy-Channel-Reference) for full details.
+See [Privacy Channel Reference](Privacy-Channel-Reference) for full details.
 
 ## See Also
 
-- [Privacy Channel Reference](Components/Privacy-Channel-Reference) — limitations, requirements, channel ID behavior
+- [Privacy Channel Reference](Privacy-Channel-Reference) — limitations, requirements, channel ID behavior
 - [How to Set Up Voice Channels](How-to-Set-Up-Voice-Channels) — step-by-step setup guides
 - [Architecture](Architecture) — how channels fit into the audio system
