@@ -29,14 +29,6 @@ WorldAudio **only works with Unity-based video players** (e.g., Unity VideoPlaye
 
 **Workaround:** Use Unity-based video players. For AVPro, use a separate audio source component on the same GameObject and configure it manually.
 
-## Single Listener Requirement
-
-The WorldAudio system assumes **exactly one `AudioListener`** in the scene. Multiple listeners are not supported.
-
-**Why:** Importance calculations and occlusion raycasts are relative to a single listener position. Multiple listeners would require duplicating these calculations.
-
-**Workaround:** Use a single camera with an `AudioListener`. Do not add `AudioListener` to other cameras.
-
 ## Direct Control Restrictions
 
 Once an `AudioSource` is registered with WorldAudio, you **cannot** control it directly from your code. WorldAudio manages play/pause/culling state based on importance and privacy.
