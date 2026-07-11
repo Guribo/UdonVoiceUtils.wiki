@@ -13,11 +13,13 @@ Both are independent — you can enable one, both, or neither.
 
 ## How It Works
 
-The system uses dot products between head forward vectors and the direction between players:
+The system uses dot products between head forward vectors and the direction between players. Each dot is normalised to [0,1] and offset by the directionality value, so the relationship between directionality and range reduction is non-linear.
 
 1. **Listener effect**: dot(listener forward, direction to speaker) — facing toward = full range, facing away = reduced range
 2. **Player effect**: dot(speaker backward, direction to listener) — speaker facing away = reduced range
 3. Both effects are multiplied together for the final range multiplier
+
+The effect is continuous — the range scales smoothly based on the angle between head facing and direction.
 
 ### Value Behavior
 
@@ -26,6 +28,8 @@ The system uses dot products between head forward vectors and the direction betw
 | `0.0` | No directionality — range unchanged regardless of head rotation |
 | `0.5` | Moderate — facing away reduces range by ~50% |
 | `1.0` | Full — facing away can reduce range up to 100% |
+
+> The mapping is non-linear due to dot product normalisation — `0.5` does not mean exactly 50% reduction at all angles.
 
 ## Where to Configure
 

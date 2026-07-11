@@ -50,12 +50,12 @@ PostLateUpdate (every frame)
 - Raycast from listener head toward emitter head
 - 0 hits → full clarity (1.0)
 - 1 hit → check distance, apply obstacle/player clarity
-- 2 hits → environment dominates over player
+- 2 hits → environment dominates, unless both hits are player avatars → player clarity applies
 - See [Occlusion](Occlusion) for details
 
 ##### Directionality
 
-- Dot product of head forward vectors
+- Two dot products: listener's forward vs direction-to-speaker, speaker's backward vs direction-to-listener
 - Listener facing away → reduced range
 - Speaker facing away → reduced range
 - Both multiplied for final multiplier
@@ -83,7 +83,7 @@ Same calculation for avatar audio sources (footsteps, animations, etc.).
 #### 5. Update AudioSources
 
 - `SetVoiceGain()`, `SetVoiceVolumetricRadius()`
-- Avatar audio: `SetAvatarAudioGain()`, `SetAvatarAudioDistanceFar()`, etc.
+- Avatar audio: `SetAvatarAudioGain()`, `SetAvatarAudioFarRadius()`, etc.
 - Reverb filter applied if configured
 
 ### Time-Sliced Processing
@@ -159,7 +159,7 @@ Partition 2: [16 emitters]   ← updates less often
 
 Configure via `PartitionState`:
 - `Partitions` (1–10) — number of buckets
-- `PartitionGrowthFactor` (2–6) — size multiplier between partitions
+- `PartitionGrowthFactor` (default: 4) — size multiplier between partitions (recommended range: 2–6)
 
 ## See Also
 

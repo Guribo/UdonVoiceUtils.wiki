@@ -40,7 +40,7 @@ The [DefaultPlayerOcclusion](DefaultPlayerOcclusion) strategy checks for `AudioO
 
 ## Layer Mask Configuration
 
-The `playerOcclusionMask` field on `PlayerAudioController` determines which layers are checked by the raycast:
+The `OcclusionMask` field on the [PlayerAudioController](PlayerAudioController) determines which layers are checked by the raycast:
 
 - If the **UI layer** is in the mask, player capsules are detected (enables player occlusion)
 - If UI layer is not in the mask, only environment obstacles are detected

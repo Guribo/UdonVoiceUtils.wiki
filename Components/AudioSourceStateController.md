@@ -17,10 +17,10 @@ Part of the WorldAudio subsystem. One per `OccludedEmitter`. Automatically calle
 When an emitter is culled (beyond max active sources or privacy-gated):
 1. Playback is suspended and the current position is saved
 2. The actual `AudioSource` is stopped
-3. Logical position continues to advance virtually
+3. Logical playback position is computed from elapsed time on resume
 4. When the emitter becomes active again, playback resumes from the correct position
 
-If the clip changes during culling, playback restarts from the beginning.
+If the clip length changes during culling, playback restarts from the beginning.
 
 ## Important Limitation
 

@@ -5,9 +5,9 @@
 
 ## Overview
 
-The UdonSharpbehaviour VoiceOverrideDoor is a component which
+The UdonSharpBehaviour VoiceOverrideDoor is a component which
 - can be used to transition in and out of areas that are affected by **VoiceOverrideRoom**
-- has a configurable enter/exit direction
+- has a configurable exit direction
 - can be used as e.g.:
   - door
   - water surface

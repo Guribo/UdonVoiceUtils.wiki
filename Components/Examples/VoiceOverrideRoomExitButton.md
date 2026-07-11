@@ -5,7 +5,7 @@
 
 ## Overview
 
-The UdonSharpbehaviour VoiceOverrideRoomExitButton is a component which
+The UdonSharpBehaviour VoiceOverrideRoomExitButton is a component which
 - can be used to transition out of areas that are affected by **VoiceOverrideRoom**
 - has a configurable optional exit location
 - can be used as e.g.:

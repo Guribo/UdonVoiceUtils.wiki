@@ -11,6 +11,8 @@ The system reads each player's avatar eye height (in meters) and evaluates an `A
 
 The multiplier is applied to voice distance far/near, volumetric radius, and avatar audio ranges.
 
+> If a player's height falls outside the curve's time range, Unity clamps to the nearest endpoint value.
+
 ## Default Behavior
 
 The default curve is constant at `1.0` — height has no effect on range. This preserves backward compatibility. To enable height scaling, edit the curve.

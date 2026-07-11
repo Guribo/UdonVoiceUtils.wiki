@@ -1,14 +1,13 @@
 # VoiceOverrideTriggerZone
 `Packages/tlp.udonvoiceutils/Runtime/Examples/VoiceOverrideTriggerZone.cs`
 
-*Adds all players currently in contact with the attached trigger to a **PlayerAudioOverride**.*
+*Adds players entering the trigger zone and removes them on exit to a **PlayerAudioOverride**.*
 
 ## Overview
 
-The UdonSharpbehaviour VoiceOverrideTriggerZone is a component which
+The UdonSharpBehaviour VoiceOverrideTriggerZone is a component which
 - can be used to define level areas in which players are affected by a **PlayerAudioOverride**
 - is entirely local (no synchronization required)
-- most reliable
 - requires colliders covering the entire area where the effects of the **PlayerAudioOverride** should be present
 
 ## Prefab

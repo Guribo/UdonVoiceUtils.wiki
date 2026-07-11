@@ -27,7 +27,7 @@ controller.UnIgnorePlayer(player);  // remove from ignore list
 
 ## Behavior
 
-- Invalid players are automatically cleaned up on `Add()`
+- Invalid players are automatically cleaned up when the ignore list is modified
 - Ignored players are skipped during the time-sliced update loop
 - Effects (occlusion, directionality) are reverted when a player is first ignored
 

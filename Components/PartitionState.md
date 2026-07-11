@@ -17,14 +17,19 @@ Part of the WorldAudio subsystem. Used internally by `WorldAudioController` — 
 | Field | Default | Range | Description |
 |-------|---------|-------|-------------|
 | `Partitions` | `3` | 1–10 | Number of priority partitions. Earlier = high priority, later = low priority |
-| `PartitionGrowthFactor` | `4` | 2–6 | Each partition is this many times larger than the previous. Higher = more skewed toward distant sources |
+| `PartitionGrowthFactor` | `4` | Recommended: 2–6 | Each partition is this many times larger than the previous. Higher = more skewed toward distant sources |
 
 ### Partition Size Example
 
-With `Partitions = 3` and `PartitionGrowthFactor = 4`:
-- Partition 0: 1 emitter
-- Partition 1: 4 emitters
-- Partition 2: 16 emitters
+With `Partitions = 3` and `PartitionGrowthFactor = 4`, emitters are distributed in a 1:4:16 ratio across partitions. The exact count depends on total emitters:
+
+| Total Emitters | Partition 0 | Partition 1 | Partition 2 |
+|----------------|-------------|-------------|-------------|
+| 21 | 1 | 4 | 16 |
+| 50 | 3 | 9 | 38 |
+| 100 | 5 | 19 | 76 |
+
+Partition 0 (highest priority) gets the fewest emitters; Partition 2 (lowest priority) gets the most.
 
 ## Important Limitation
 

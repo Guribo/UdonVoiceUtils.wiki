@@ -2,6 +2,8 @@
 > **IMPORTANT: this is an example to show of how to create custom scripts that interact with a `PlayerAudioOverride`.**
 >
 > **You do not need to recreate it to have override zones. A working prefab you can use is already included in the Unity package!**
+
+**Prerequisites:** VRChat World SDK 3.10.3+ and UdonVoiceUtils 6.0.0+
 ---
 
 # Overview
@@ -57,10 +59,12 @@ In this tutorial you will learn how to
    <br>
    ![07](Advanced_Tutorial_1/07.png)  
    
-4. Adjust the settings to your liking (e.g. increase the `Voice Distance Far` to 200 m)  
+4. Adjust the settings to your liking (e.g. increase the `Voice Distance Far` to 200 m — note: increasing far range may require reducing voice gain to prevent clipping)  
    <br>
    ![08](Advanced_Tutorial_1/08.png)
    > *Note: Hover with the cursor above the option names to get additional information.*
+
+   > *Note: `PlayerAudioOverride` requires a `PlayerSet` reference. Typically, `PlayerSet` is placed on a child GameObject of the audio override. For the standard setup pattern, refer to the included example prefabs (e.g. `VoiceOverrideTriggerZone` or `VoiceOverrideRoom` in `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Examples/`). When testing with ClientSim, one expected error about `AudioListener` may appear in the console — this is normal and can be ignored.*
 
 # 4. Make the zone affect all players in the zone
 1. Create a new UdonSharpBehaviour (call it e.g. `VoiceOverrideZone`)  
@@ -82,9 +86,8 @@ In this tutorial you will learn how to
    using UdonSharp;
    using UnityEngine;
    using VRC.SDKBase;
-   using VRC.Udon;
    
-   namespace TLP.UdonVoiceUtils.Tutorials.VoiceOverrideZone
+   namespace MyProject.VoiceOverrideZone
    {
        public class VoiceOverrideZone : UdonSharpBehaviour
        {
@@ -92,6 +95,7 @@ In this tutorial you will learn how to
        }
    }
    ````
+   > *Note: If you are using a custom assembly definition (`.asmdef`) for your project, make sure to reference the UdonVoiceUtils assembly definitions so the `PlayerAudioOverride` type is accessible.*
 5. Add the Trigger enter and trigger exit methods to receive these event when any player starts/stops intersecting the trigger of the zone
    <br>
    ````c#
@@ -110,14 +114,14 @@ In this tutorial you will learn how to
 6. Add a public variable of type `PlayerAudioOverride` to be able to add/remove players to/from it.
    <br>
    ````c#
-   using TLP.UdonVoiceUtils.Runtime.Core;
+   using TLP.UdonVoiceUtils.Runtime.Core.PlayerAudio;
    ...
    
-   namespace TLP.UdonVoiceUtils.Tutorials.VoiceOverrideZone
+   namespace MyProject.VoiceOverrideZone
    {
       public class VoiceOverrideZone : UdonSharpBehaviour
       {
-         public PlayerAudioOverride playerAudioOverride;
+         public PlayerAudioOverride PlayerAudioOverride;
          ...
    ````
    
@@ -128,13 +132,13 @@ In this tutorial you will learn how to
    public override void OnPlayerTriggerEnter(VRCPlayerApi player)
    {
        if (!Utilities.IsValid(player) // do nothing for invalid players
-           || !Utilities.IsValid(playerAudioOverride)) // or when the required components are invalid)
+           || !Utilities.IsValid(PlayerAudioOverride)) // or when the required components are invalid)
        {
            return;
        }
    
-       // add the player to the override
-       playerAudioOverride.AddPlayer(player);
+       // add the player to the override (returns true if successful)
+       PlayerAudioOverride.AddPlayer(player);
    }
    ````
 
@@ -144,13 +148,13 @@ In this tutorial you will learn how to
    public override void OnPlayerTriggerExit(VRCPlayerApi player)
    {
        if (!Utilities.IsValid(player) // do nothing for invalid players
-           || !Utilities.IsValid(playerAudioOverride)) // or when the required components are invalid
+           || !Utilities.IsValid(PlayerAudioOverride)) // or when the required components are invalid
        {
            return;
        }
    
-       // remove player from the override
-       playerAudioOverride.RemovePlayer(player);
+       // remove player from the override (returns true if successful)
+       PlayerAudioOverride.RemovePlayer(player);
    }
    ````
    
@@ -159,43 +163,42 @@ In this tutorial you will learn how to
    using UdonSharp;
    using UnityEngine;
    using VRC.SDKBase;
-   using VRC.Udon;
-   using TLP.UdonVoiceUtils.Runtime.Core;
+   using TLP.UdonVoiceUtils.Runtime.Core.PlayerAudio;
     
-   namespace TLP.UdonVoiceUtils.Tutorials.VoiceOverrideZone
+   namespace MyProject.VoiceOverrideZone
    {
        public class VoiceOverrideZone : UdonSharpBehaviour
        {
-           public PlayerAudioOverride playerAudioOverride;
+           public PlayerAudioOverride PlayerAudioOverride;
    
            public override void OnPlayerTriggerEnter(VRCPlayerApi player)
            {
                if (!Utilities.IsValid(player) // do nothing for invalid players
-                   || !Utilities.IsValid(playerAudioOverride)) // or when the required components are invalid)
+                   || !Utilities.IsValid(PlayerAudioOverride)) // or when the required components are invalid)
                {
                    return;
                }
    
-               // add the player to the override
-               playerAudioOverride.AddPlayer(player);
+               // add the player to the override (returns true if successful)
+               PlayerAudioOverride.AddPlayer(player);
            }
    
            public override void OnPlayerTriggerExit(VRCPlayerApi player)
            {
                if (!Utilities.IsValid(player) // do nothing for invalid players
-                   || !Utilities.IsValid(playerAudioOverride)) // or when the required components are invalid
+                   || !Utilities.IsValid(PlayerAudioOverride)) // or when the required components are invalid
                {
                    return;
                }
    
-               // remove player from the override
-               playerAudioOverride.RemovePlayer(player);
+               // remove player from the override (returns true if successful)
+               PlayerAudioOverride.RemovePlayer(player);
            }
        }
    }
    ````
    
-10. Finally assign the `playerAudioOverride` field to the PlayerAudioOverride component on your zone  
+10. Finally assign the `PlayerAudioOverride` field to the PlayerAudioOverride component on your zone  
     <br>
     ![final](Advanced_Tutorial_1/final.gif)
     

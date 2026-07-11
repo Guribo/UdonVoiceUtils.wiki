@@ -17,7 +17,7 @@ Only one allowed per scene. Reads configuration from `PlayerAudioController`.
 | Field | Default | Range | Description |
 |-------|---------|-------|-------------|
 | `ImportanceUpdatesPerFrame` | `1` | 1–100 | Emitters to recalculate importance for per frame. Higher = more responsive, more CPU |
-| `UpdatesPerFrame` | `1` | 1–100 | Emitters to update (apply effects) per frame. Higher = more responsive, more CPU |
+| `UpdatesPerFrame` | `3` | 1–100 | Emitters to update (apply effects) per frame. Higher = more responsive, more CPU |
 | `MaxActiveSources` | `32` | — | Max concurrent active emitters. Beyond this, lowest-importance emitters are culled |
 
 ## Dependencies
@@ -25,7 +25,7 @@ Only one allowed per scene. Reads configuration from `PlayerAudioController`.
 | Field | Type | Purpose |
 |-------|------|---------|
 | `ImportanceTree` | `AvlTree` | AVL tree for importance-based sorting |
-| `PlayerAudioController` | `PlayerAudioController` | Reads occlusion config and local override from this |
+| `PlayerAudioController` | `PlayerAudioController` | Reads occlusion config and local override from this. Resolved at runtime via `VoiceUtils.FindPlayerAudioController()` |
 | `PartitionState` | `PartitionState` | Partition configuration |
 | `PartitionCursor` | `PartitionCursor` | Round-robin iteration state |
 | `EmitterRegistry` | `EmitterRegistry` | Tracks active emitters |

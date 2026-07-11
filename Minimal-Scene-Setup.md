@@ -11,7 +11,6 @@
 1. In the **Project** window, search for `TLP_`
 2. Filter results: **In Packages**
 3. Drag **TLP_Essentials** into your scene
-   - Contains `WorldVersionCheck` — optional, can be deleted from scene
 
 ### 2. Add PlayerAudioController
 

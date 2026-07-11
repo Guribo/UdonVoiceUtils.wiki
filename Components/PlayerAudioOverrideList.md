@@ -5,7 +5,7 @@
 
 ## Overview
 
-The UdonSharpbehaviour PlayerAudioOverrideList is the component which
+The UdonSharpBehaviour PlayerAudioOverrideList is the component which
 - is used by the `PlayerAudioController` to determine which override to apply to a player
 - contains all overrides a single player is currently affected by
 - is always sorted by `PlayerAudioOverride.Priority`
@@ -21,6 +21,7 @@ The UdonSharpbehaviour PlayerAudioOverrideList is the component which
 | `RemoveOverride(PlayerAudioOverride)` | `int` | Remove an override, returns remaining count |
 | `GetMaxPriority(VRCPlayerApi, out PlayerAudioOverride)` | `bool` | Get the highest-priority override not blacklisting the player |
 | `Get(int index)` | `PlayerAudioOverride` | Get override at index (consolidates invalid entries first) |
+| `Contains(PlayerAudioOverride)` | `bool` | Check if the list contains a specific override |
 | `Overrides` | `int` | Number of valid overrides in the list |
 
 ## Behavior

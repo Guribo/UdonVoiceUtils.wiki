@@ -13,7 +13,7 @@ UdonVoiceUtils has two independent audio systems running side by side:
 │   (Player Voice)                    │  │   (AudioSource Emitters)            │
 │                                     │  │                                     │
 │   MVC Pattern:                      │  │   Importance-Based:                 │
-│   View ←→ Controller ←→ Model      │  │   Registry → Tree → Partitions      │
+│   View ←→ Controller ←→ Model       │  │   Registry → Tree → Partitions      │
 │                                     │  │                                     │
 │   • VRCPlayerApi-based              │  │   • AudioSource-based               │
 │   • Time-sliced player updates      │  │   • Time-sliced emitter updates     │
@@ -68,7 +68,7 @@ The microphone subsystem uses the same MVC pattern:
 | Role | Component |
 |------|-----------|
 | Model | `MicModel` — holds `UserId` and `IsOn` state |
-| Controller | `MicController` — manages pickup/drop, activation logic |
+| Controller | `MicController` — activation logic (pickup/drop handled by `PickupMicrophone`) |
 | View | `MicView` — mic UI display |
 
 See [PickupMicrophone](Components/Examples/PickupMicrophone) for microphone architecture details.
@@ -144,7 +144,7 @@ Per-emitter lifecycle controller. Manages importance, reverb, culling, and priva
 
 Muffles audio behind walls/obstacles.
 
-- `PlayerOcclusionStrategy` — interface for occlusion behavior
+- `PlayerOcclusionStrategy` — abstract base class for occlusion behavior
 - `DefaultPlayerOcclusion` — raycast-based, uses AudioObstacle clarity
 - `NullPlayerOcclusion` — no occlusion (passthrough)
 - See [Occlusion](Occlusion) for details
@@ -197,9 +197,8 @@ TLP_PlayerAudioController (prefab)
 │   └── DefaultConfiguration (reset defaults)
 └── ...
 
-TLP_Essentials (prefab)
+TLP_Essentials (prefab, from tlp.udonutils dependency)
 ├── TLP_Logger
-├── WorldVersionCheck
 └── ...
 ```
 

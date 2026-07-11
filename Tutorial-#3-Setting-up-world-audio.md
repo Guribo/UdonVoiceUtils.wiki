@@ -50,6 +50,7 @@ You will learn how to:
 1. Add an **OccludedEmitter** component to the same GameObject
 2. The following components are added automatically:
    - `ReverbController` — manages reverb and lowpass filter
+   - `AudioSourceStateController` — play/pause/cull state machine
    - `AudioLowPassFilter` — distance-based muffling
    - `AudioReverbFilter` — reverb effect
 
@@ -115,7 +116,7 @@ Select the `TLP_WorldAudioController` and adjust if needed:
 The WorldAudio system manages your AudioSource through the emitter lifecycle:
 
 1. **Startup** — OccludedEmitter registers with the EmitterRegistry
-2. **Importance scoring** — each frame, WorldAudioController recalculates importance based on distance, volume, and priority
+2. **Importance scoring** — each frame, WorldAudioController recalculates importance based on AudioSource priority and effective volume (which depends on distance and rolloff mode)
 3. **Culling** — when beyond MaxActiveSources, lowest-importance emitters are suspended
 4. **Reverb/lowpass** — distance-based audio effects applied automatically
 5. **Reactivation** — when a culled emitter becomes important again, it resumes seamlessly

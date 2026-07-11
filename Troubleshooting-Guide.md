@@ -7,8 +7,8 @@ Step-by-step diagnostic walkthroughs for common issues.
 If you see errors after adding UVU:
 
 1. You may have an incompatible UdonUtils version
-2. Remove **both** UdonVoiceUtils and UdonUtils from your project via VCC/ALCOM
-3. Add **only** UdonVoiceUtils again — this installs the latest compatible UdonUtils automatically
+2. Remove UdonVoiceUtils and all its TLP dependencies (UdonUtils, UdonAvlTree) from your project via VCC/ALCOM
+3. Add UdonVoiceUtils again — this installs the latest compatible versions of all dependencies automatically
 
 ## Something Is Not Working
 

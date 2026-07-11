@@ -6,20 +6,9 @@ VRChat SDK and Unity version requirements for UdonVoiceUtils.
 
 | Dependency | Minimum Version | Notes |
 |------------|-----------------|-------|
-| Unity | 2022.3.22f1 | VRChat current version |
+| Unity | 2022.3.22f1 | VRChat recommended |
 | VRChat World SDK | 3.10.3 | Required for upload |
 | VRChat Creator Companion | Latest | Recommended for package management |
-
-## SDK Version Features
-
-UdonVoiceUtils uses basic UdonSharp functionality and does not require advanced SDK features. However, understanding SDK capabilities helps with integration:
-
-| SDK Version | Key Features | UVU Relevance |
-|-------------|--------------|---------------|
-| 3.7.4 | Persistence API (PlayerData/PlayerObject) | Not used by UVU core — available for custom extensions |
-| 3.8.1 | `[NetworkCallable]` attribute | Not used by UVU core — available for custom extensions |
-| 3.10.0 | Dynamics for Worlds (PhysBones, Contacts, VRC Constraints) | Not used by UVU core — available for custom extensions |
-| 3.10.3 | `VRCPlayerApi.isVRCPlus`, VRCRaycast | Not used by UVU core |
 
 ## Package Dependencies
 

@@ -29,7 +29,7 @@ This filter is activated when a player enters a zone with reverb and deactivated
 4. **Disable the GameObject** — the system enables it automatically when a player enters the zone and disables it when they leave
 5. Assign the `AudioReverbFilter` to the `Optional Reverb` field on `PlayerAudioOverride`
 
-When a player enters this zone, the controller copies the zone's reverb settings to the main filter. When they leave, reverb is cleared.
+When a player enters this zone, the controller copies the zone's reverb settings to the main filter. When they leave, reverb is disabled.
 
 ### 3. Test
 

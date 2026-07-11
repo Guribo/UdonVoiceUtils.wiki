@@ -26,4 +26,4 @@
 ## After Uninstalling
 
 - Remove any TLP prefabs from your scenes (search for `TLP_` in hierarchy)
-- Remove any scripts referencing UVU components
+- Remove or update any scripts that reference UdonVoiceUtils types (they will cause compile errors after uninstall)

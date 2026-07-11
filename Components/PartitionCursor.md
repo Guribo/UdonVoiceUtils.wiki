@@ -10,11 +10,11 @@
 
 `PartitionCursor` manages how emitters are updated across frames. Emitters are divided into partitions (buckets) based on importance. High-priority emitters (close to listener) get their own partition and update every frame. Low-priority emitters share larger partitions and update less frequently.
 
-Part of the WorldAudio subsystem. Used internally by `WorldAudioController` — world creators do not interact with this component directly.
+Part of the WorldAudio subsystem. Managed by `PartitionState` (lifecycle) and used by `WorldAudioController` (per-frame iteration). World creators do not interact with this component directly.
 
 ## How It Works
 
-Emitters are divided into partitions with exponential bucket sizes:
+Emitters are divided into partitions with exponential bucket sizes. Sizes shown are for the default configuration (3 partitions, growth factor 4, 21 emitters). Actual sizes scale with emitter count.
 
 ```
 Partition 0: [emitter 0]           ← size 1 (highest priority, updates every frame)

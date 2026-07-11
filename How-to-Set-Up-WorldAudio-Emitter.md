@@ -25,6 +25,7 @@ Step-by-step guide for adding managed AudioSources to your scene using the World
 
 1. Add an **OccludedEmitter** component to the same GameObject
 2. The following components are added automatically:
+   - `AudioSource` — also auto-added via RequireComponent, but already present from step 1
    - `ReverbController` — manages reverb and lowpass filter
    - `AudioSourceStateController` — play/pause/cull state machine
    - `AudioLowPassFilter` — distance-based muffling

@@ -9,10 +9,11 @@ Step-by-step guide for making avatar height affect voice range in your world.
 
 ## Set Up Global Height Scaling
 
-1. Select the `TLP_PlayerAudioController` GameObject
-2. Find the **PlayerAudioConfigurationModel** component
-3. Locate the `HeightToVoiceCorrelation` field (AnimationCurve)
-4. Edit the curve:
+1. Expand the `TLP_PlayerAudioController` hierarchy
+2. Select the `LocalConfiguration` child GameObject
+3. Find the **PlayerAudioConfigurationModel** component
+4. Locate the `HeightToVoiceCorrelation` field (AnimationCurve)
+5. Edit the curve:
    - **X-axis**: avatar eye height in meters (range: 0–25m)
    - **Y-axis**: voice range multiplier (1.0 = no change)
 
@@ -39,11 +40,10 @@ Step-by-step guide for making avatar height affect voice range in your world.
 
 ## Test
 
-1. Enable **ClientSim**
-2. Click **Play**
-3. Set your avatar height to different values
-4. Walk away from a speaker — taller avatars should be heard at greater distance
-5. Enter a zone with per-zone height scaling — verify zone curve takes effect
+1. Enable **ClientSim** — verify no compile errors
+2. For actual height behavior testing: use **Build and Test** (launch 2 instances, join same private instance)
+3. On one instance: set avatar height to different values, walk away — verify taller avatars heard farther
+4. Enter a zone with per-zone height scaling — verify zone curve takes effect
 
 ## Tips
 

@@ -9,7 +9,6 @@ Symptom → cause → fix lookup tables for common issues.
 | AudioSource not playing | Missing OccludedEmitter | Add OccludedEmitter to the AudioSource GameObject |
 | AudioSource stuck silent | Direct `AudioSource.Play()`/`Stop()` used | Use `AudioSourceStateController` methods instead, or don't attach OccludedEmitter |
 | Audio not managed by WorldAudio | AVPro Video Player | AVPro bypasses Unity audio pipeline. Use Unity VideoPlayer, or add a separate AudioSource for manual control |
-| Emitters not updating | Multiple AudioListeners | WorldAudio supports exactly one AudioListener. Remove extras from other cameras |
 | AudioSources randomly silent | Exceeded VRChat ~32 active limit | WorldAudio manages this via `MaxActiveSources`. Lower the value to stay within budget |
 | Emitter reverb not working | Missing OccludedEmitter | Add OccludedEmitter to the AudioSource GameObject (required for reverb) |
 

@@ -6,7 +6,7 @@ All example prefabs are located at `Packages/tlp.udonvoiceutils/Runtime/Prefabs/
 
 | Prefab | Purpose | Components | Details |
 |--------|---------|------------|---------|
-| VoiceOverrideTriggerZone | Zone-based voice override | `PlayerAudioOverride`, trigger collider | Players inside the trigger are affected by the override. Local, no sync needed. | 
+| VoiceOverrideTriggerZone | Zone-based voice override | `VoiceOverrideTriggerZone`, `PlayerAudioOverride`, trigger collider | Players inside the trigger are affected by the override. Local, no sync needed. |
 
 See [VoiceOverrideTriggerZone](Components/Examples/VoiceOverrideTriggerZone) for full details.
 
@@ -15,9 +15,9 @@ See [VoiceOverrideTriggerZone](Components/Examples/VoiceOverrideTriggerZone) for
 | Prefab | Purpose | Components | Details |
 |--------|---------|------------|---------|
 | VoiceOverrideRoom | Synchronized room with enter/exit | `VoiceOverrideRoom`, `PlayerAudioOverride` | Tracks players in/out, syncs across network. Supports doors and buttons for entry/exit. |
-| VoiceOverrideDoor | Door-based room enter/exit | `VoiceOverrideDoor` | Configurable enter/exit direction. Connects to a VoiceOverrideRoom. |
-| VoiceOverrideRoomEnterButton | Button-based room enter | `VoiceOverrideRoomEnterButton` | Teleports player into room on interact. Optional enter location. |
-| VoiceOverrideRoomExitButton | Button-based room exit | `VoiceOverrideRoomExitButton` | Teleports player out of room on interact. Optional exit location. |
+| VoiceOverrideDoor | Door-based room enter/exit | Script: `VoiceOverrideDoor` | Configurable enter/exit direction. Connects to a VoiceOverrideRoom. Requires a GameObject with a BoxCollider (trigger). No prefab — attach script manually. |
+| VoiceOverrideRoomEnterButton | Button-based room enter | Script: `VoiceOverrideRoomEnterButton` | Teleports player into room on interact. Optional enter location. No prefab — attach script manually. |
+| VoiceOverrideRoomExitButton | Button-based room exit | Script: `VoiceOverrideRoomExitButton` | Teleports player out of room on interact. Optional exit location. No prefab — attach script manually. |
 
 See [VoiceOverrideRoom](Components/Examples/VoiceOverrideRoom) for full details.
 
@@ -26,9 +26,9 @@ See [VoiceOverrideRoom](Components/Examples/VoiceOverrideRoom) for full details.
 | Prefab | Purpose | Components | Details |
 |--------|---------|------------|---------|
 | PickupMicrophone | Pickupable mic | `PickupMicrophone`, `VRC_Pickup`, `PlayerAudioOverride`, `MicModel` | Extends voice range while held. Synchronized across players. |
-| InteractMicrophone (Hold Use to talk) | Push-to-talk mic | `InteractMicrophone`, `MicActivation`, `PlayerAudioOverride` | Hold Use button to activate. |
-| InteractMicrophone (Toggle with Use) | Toggle mic | `InteractMicrophone`, `MicActivation`, `PlayerAudioOverride` | Press Use to toggle on/off. |
-| InteractMicrophone (Toggle + keeps ON on drop) | Persistent toggle mic | `InteractMicrophone`, `MicActivation`, `PlayerAudioOverride` | Toggle mic that stays on when dropped. |
+| InteractMicrophone (Hold Use to talk) | Pickup mic — hold Use while holding to talk | `InteractMicActivation`, `PlayerAudioOverride` | Hold Use button to activate. |
+| InteractMicrophone (Toggle with Use) | Toggle mic | `InteractMicActivation`, `PlayerAudioOverride` | Press Use to toggle on/off. |
+| InteractMicrophone (Toggle with Use + keeps ON state on drop) | Persistent toggle mic | `InteractMicActivation`, `PlayerAudioOverride` | Toggle mic that stays on when dropped. |
 
 See [PickupMicrophone](Components/Examples/PickupMicrophone) for microphone architecture (MVC pattern).
 

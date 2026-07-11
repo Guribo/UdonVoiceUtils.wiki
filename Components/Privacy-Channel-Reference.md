@@ -9,13 +9,14 @@ Technical reference for privacy channel configuration and behavior.
 | Field | Location | Description |
 |-------|----------|-------------|
 | `PrivacyChannelId` | `PlayerAudioOverride` | Channel ID for this override. `-1` = no privacy (always audible) |
-| `DisallowListeningToChannel` | `PlayerAudioOverride` | If set, players with this override cannot hear outsiders |
+| `AdditionalPrivacyChannelIds` | `PlayerAudioOverride` | Additional channel IDs the local player can hear when this override is active |
+| `DisallowListeningToChannel` | `PlayerAudioOverride` | If set, prevents the local player from listening to any other player in the same channel |
 
 ## Known Limitations
 
 | Limitation | Detail |
 |------------|--------|
-| One channel per player | Each player can only be in 1 channel at any point in time |
+| One channel per override | Each override has one primary channel, but `AdditionalPrivacyChannelIds` can extend listening to multiple channels |
 | Delayed channel changes | Entering or leaving a channel takes effect delayed depending on the `PlayerAudioController` update rate |
 | Priority conflicts | A player being added to an override does not prevent being added to a different override |
 
@@ -35,7 +36,7 @@ Additionally, at least one component is required to add/remove players from the 
 
 | Component | Add Mechanism | Remove Mechanism | Networking |
 |-----------|---------------|------------------|------------|
-| [PickupMicrophone](Components/Examples/PickupMicrophone) | Item pickup | Item drop | Manually synchronized |
+| [PickupMicrophone](Examples/PickupMicrophone) | Item pickup | Item drop | Manually synchronized |
 | [VoiceOverrideTriggerZone](Components/Examples/VoiceOverrideTriggerZone) | Player trigger enter | Player trigger exit | Local |
 
 Alternatively, you can integrate adding/removing of players into your own custom UdonSharpBehaviours. See the [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) for examples.

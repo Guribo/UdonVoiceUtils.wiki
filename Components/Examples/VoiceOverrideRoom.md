@@ -5,7 +5,7 @@
 
 ## Overview
 
-The UdonSharpbehaviour VoiceOverrideRoom is a component which
+The UdonSharpBehaviour VoiceOverrideRoom is a component which
 - keeps track of players being added/removed from a given **PlayerAudioOverride** component
 - sends the updated player list to all other players when it changes
 - adds/removes the local player to/from the list of affected players when it receives an out-of-date player list and sends it again to other players
@@ -23,9 +23,12 @@ The UdonSharpbehaviour VoiceOverrideRoom is a component which
 
 `Packages/tlp.udonvoiceutils/Runtime/Prefabs/Examples/VoiceOverrideRoom.prefab`
 
+The prefab includes a `PlayerAudioOverride` on the root GameObject — adjust its settings directly, no need to add one separately.
+
 ## Related
 
 - [VoiceOverrideDoor](VoiceOverrideDoor) — door-based enter/exit
 - [VoiceOverrideRoomEnterButton](VoiceOverrideRoomEnterButton) — button-based enter
 - [VoiceOverrideRoomExitButton](VoiceOverrideRoomExitButton) — button-based exit
 - [PlayerAudioOverride](../PlayerAudioOverride) — the override this room controls
+- [Tutorial #1](../Tutorial-#1-How-to-create-a-voice-override-zone) — how to create a voice override zone

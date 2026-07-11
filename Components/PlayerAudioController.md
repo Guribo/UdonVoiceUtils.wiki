@@ -45,10 +45,6 @@ It:
 |-------|---------|-------------|
 | `PlayerUpdateRate` | `1` | How many players to update per frame. `0` = all players every frame (performance risk) |
 
-## Execution Order
-
-The controller runs after all other audio components (`PlayerAudioOverrideList`, `PlayerOcclusionStrategy`, `PlayerAudioOverride`), processing players in time-sliced fashion.
-
 ## Related
 
 - [PlayerAudioOverride](PlayerAudioOverride) — per-zone/per-item override settings

@@ -12,7 +12,7 @@ The WorldAudio system **only works with Unity-based video players** (e.g., Unity
 
 ## AudioSources Cannot Be Directly Controlled
 
-Once an `AudioSource` is registered with WorldAudio, you **cannot** control it directly from your code. WorldAudio manages play/pause/culling state based on importance and privacy.
+Once an `AudioSource` is registered with WorldAudio, you **should not** control it directly from your code. WorldAudio manages play/pause/culling state based on importance and privacy.
 
 **Why:** WorldAudio calculates importance scores and decides which AudioSources should be active. Directly setting `AudioSource.Play()` or `AudioSource.Stop()` conflicts with WorldAudio's management.
 

@@ -18,8 +18,8 @@ The WorldAudio system manages these limits via `MaxActiveSources`. When the limi
 
 - Importance recalculation happens every frame for a subset of emitters
 - More emitters = more CPU per frame
-- Reverb requires raycasting — more raycasts = more CPU
-- Use `PartitionState` to tune update frequency vs. responsiveness
+- Occlusion requires raycasting — more raycasts = more CPU
+- Use `PartitionState` to configure emitter partitioning. Tune update frequency with `UpdatesPerFrame` and `ImportanceUpdatesPerFrame` on WorldAudioController
 
 ## AVPro Incompatibility
 

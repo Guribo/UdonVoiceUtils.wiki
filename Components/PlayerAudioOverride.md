@@ -5,7 +5,7 @@
 
 ## Overview
 
-The UdonSharpbehaviour PlayerAudioOverride provides custom:
+The UdonSharpBehaviour PlayerAudioOverride provides custom:
 - a **priority** which determines whether a player is affected when added
 - **voice** audio settings (distance near/far, gain, volumetric radius, lowpass)
 - **avatar** audio settings (near/far radius, gain, spatialize, custom curves)
@@ -23,6 +23,13 @@ The UdonSharpbehaviour PlayerAudioOverride provides custom:
 | Field | Default | Description |
 |-------|---------|-------------|
 | `Priority` | `0` | Higher priority overrides take precedence. Equal priority = last added wins. |
+
+### References
+
+| Field | Default | Description |
+|-------|---------|-------------|
+| `PlayerSet` | — | **Required.** List of players affected by this override |
+| `OptionalPlayerBlackList` | `null` | Players excluded from this override |
 
 ### Voice
 
@@ -44,6 +51,7 @@ The UdonSharpbehaviour PlayerAudioOverride provides custom:
 | `TargetAvatarVolumetricRadius` | `0` | Range where avatar audio is not spatialized |
 | `ForceAvatarSpatialAudio` | `false` | Force all avatar sources to spatialize |
 | `AllowAvatarCustomAudioCurves` | `true` | Use custom audio curves on avatar sources |
+| `HeightToVoiceCorrelation` | `Constant(0, 25, 1)` | Maps avatar eye height (X) to voice range multiplier (Y) |
 
 ### Occlusion
 
@@ -59,6 +67,12 @@ The UdonSharpbehaviour PlayerAudioOverride provides custom:
 |-------|---------|-------------|
 | `ListenerDirectionality` | `0` | 1 = full reduction when listener faces away |
 | `PlayerDirectionality` | `0` | 1 = full reduction when emitter faces away |
+
+### Reverb
+
+| Field | Default | Description |
+|-------|---------|-------------|
+| `OptionalReverb` | `null` | Optional `AudioReverbFilter` for reverb override |
 
 ### Privacy Channels
 

@@ -6,9 +6,12 @@
 
 ## Overview
 
-Stores default audio configuration that applies to all players unless overridden. Two instances exist:
+Stores default audio configuration that applies to all players unless overridden. Three instances exist:
 - `LocalConfiguration` — local player's settings
 - `SyncedMasterConfiguration` — instance master's settings (synced to all players)
+- `DefaultConfiguration` — reset backup
+
+Configure all three with the same values.
 
 ## Settings
 
@@ -46,6 +49,8 @@ Stores default audio configuration that applies to all players unless overridden
 | `AvatarGain` | `10` | Avatar audio volume |
 | `ForceAvatarSpatialAudio` | `false` | Force 3D spatial audio |
 | `AllowAvatarCustomAudioCurves` | `true` | Allow custom rolloff curves |
+| `AvatarVolumetricRadius` | `0` | Range where avatar audio is not spatialized |
+| `HeightToVoiceCorrelation` | `Constant(0, 25, 1)` | Maps avatar eye height to voice range multiplier |
 
 ### Networking
 

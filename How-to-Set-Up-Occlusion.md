@@ -28,7 +28,7 @@ Ensure walls, floors, and ceilings have colliders on the **Environment** layer:
 ### 3. Configure Layer Mask
 
 1. Select the `TLP_PlayerAudioController` GameObject
-2. Find `Player Audio Controller` → `Player Occlusion Mask`
+2. Find `Occlusion settings` → `Occlusion Mask`
 3. Ensure **Environment** layer is checked
 4. (Optional) Check **UI** layer to enable player occlusion
 
@@ -42,12 +42,12 @@ Ensure walls, floors, and ceilings have colliders on the **Environment** layer:
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| No occlusion | Layer mask missing Environment | Add Environment layer to `playerOcclusionMask` |
+| No occlusion | Layer mask missing Environment | Add Environment layer to `OcclusionMask` |
 | Occlusion too strong | All obstacles at clarity 0 | Increase `ObstacleClarity` on AudioObstacle |
 | Occlusion too weak | Obstacles on wrong layer | Check collider layer is Environment |
-| Player occlusion not working | UI layer not in mask | Add UI layer to `playerOcclusionMask` |
+| Player occlusion not working | UI layer not in mask | Add UI layer to `OcclusionMask` |
 
-See [Troubleshooting](Troubleshooting#occlusion-not-working) for more issues.
+See [Troubleshooting](Troubleshooting-Guide#occlusion-not-working) for more issues.
 
 ## See Also
 

@@ -8,7 +8,7 @@ Occlusion muffles audio when obstacles (walls, buildings, other players) are bet
 
 ## How It Works
 
-The system uses **raycasting** from the listener's head toward the emitter's head. Hits along the ray determine how much audio is muffled.
+The system uses **raycasting** from the listener's head toward the emitter's head (hits are not ordered by distance). Hits along the ray determine how much audio is muffled.
 
 ### Raycast Logic
 
@@ -16,7 +16,9 @@ The system uses **raycasting** from the listener's head toward the emitter's hea
 |------|---------|--------|
 | 0 | Clear line of sight | Full clarity (1.0) |
 | 1 | One obstacle hit | Check distance — if > 1m from emitter, full clarity; otherwise apply obstacle/player clarity |
-| 2 | Two obstacles hit | If both are players → player clarity; otherwise → environment hit clarity |
+| 2 | Two obstacles hit | If both are players → player clarity; otherwise → `AudioObstacle` clarity on environment hit (or global fallback) |
+
+> **Note:** Player occlusion only activates when the **UI layer** is included in `playerOcclusionMask`. Without it, only environment obstacles are detected.
 
 ### Environment vs Player Occlusion
 

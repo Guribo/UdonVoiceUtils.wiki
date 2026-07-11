@@ -39,6 +39,7 @@ You will learn how to:
      - VoiceOverrideTriggerZone script (handles player enter/exit)
      - PlayerAudioOverride component
      - Canvas with label showing channel info
+     - MeshFilter + MeshRenderer (visible room volume — can be hidden)
 
 2. Select the `VoiceOverrideTriggerZone` in hierarchy
 3. Find the **PlayerAudioOverride** component in the Inspector
@@ -65,11 +66,9 @@ You will learn how to:
 
 ## 4. Test
 
-1. Enable **ClientSim**
-2. Click **Play**
-3. Walk into Room A — you are now in channel 1
-4. Walk into Room B — you switch to channel 2
-5. Players in different channels cannot hear each other
+1. Build and test with 2 VRChat instances
+2. One player joins channel 1, another joins channel 2
+3. Players in different channels cannot hear each other
 
 ---
 

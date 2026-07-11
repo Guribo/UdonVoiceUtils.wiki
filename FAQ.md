@@ -7,9 +7,9 @@
 ## How can I change the default/globally active settings?
 
 1. Navigate to your `PlayerAudioController` prefab in the scene
-2. Find `Configurations/LocalConfiguration` inside it
+2. Find `Configuration/LocalConfiguration` inside it
 3. Change its settings — this holds the active settings
-4. When using the menu: apply the same settings to `Configurations/DefaultConfiguration`
+4. When using the menu: apply the same settings to `Configuration/DefaultConfiguration`
    - This allows resetting global settings back to your defaults
 
 ## What VRChat SDK version do I need?

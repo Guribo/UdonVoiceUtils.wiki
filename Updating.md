@@ -7,6 +7,8 @@
 3. Update to the latest version
 4. Wait for Unity to recompile
 
+> If TLP UdonVoiceUtils doesn't appear, add the TLP repository: `https://guribo.github.io/TLP/` (see [Installation](Installation))
+
 ## What to Check After Updating
 
 - **MAJOR** version bump: API changes occurred — backup first, then check and update your scenes/scripts
@@ -27,6 +29,6 @@ This package uses [Semantic Versioning](https://semver.org/): `MAJOR.MINOR.PATCH
 
 If errors appear after updating:
 
-1. Remove **both** UdonVoiceUtils and UdonUtils from your project
-2. Add **only** UdonVoiceUtils again — this installs the latest compatible UdonUtils
+1. Remove UdonVoiceUtils and all its TLP dependencies (UdonUtils, UdonAvlTree) from your project
+2. Add UdonVoiceUtils again — this installs the latest compatible versions of all dependencies
 3. See [Troubleshooting](Troubleshooting) for more
