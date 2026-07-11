@@ -8,7 +8,7 @@ All example prefabs are located at `Packages/tlp.udonvoiceutils/Runtime/Prefabs/
 |--------|---------|------------|---------|
 | VoiceOverrideTriggerZone | Zone-based voice override | `VoiceOverrideTriggerZone`, `PlayerAudioOverride`, trigger collider | Players inside the trigger are affected by the override. Local, no sync needed. |
 
-See [VoiceOverrideTriggerZone](Examples/VoiceOverrideTriggerZone) for full details.
+See [VoiceOverrideTriggerZone](VoiceOverrideTriggerZone) for full details.
 
 ## Room System
 
@@ -19,7 +19,7 @@ See [VoiceOverrideTriggerZone](Examples/VoiceOverrideTriggerZone) for full detai
 | VoiceOverrideRoomEnterButton | Button-based room enter | Script: `VoiceOverrideRoomEnterButton` | Teleports player into room on interact. Optional enter location. No prefab — attach script manually. |
 | VoiceOverrideRoomExitButton | Button-based room exit | Script: `VoiceOverrideRoomExitButton` | Teleports player out of room on interact. Optional exit location. No prefab — attach script manually. |
 
-See [VoiceOverrideRoom](Examples/VoiceOverrideRoom) for full details.
+See [VoiceOverrideRoom](VoiceOverrideRoom) for full details.
 
 ## Microphones
 
@@ -30,7 +30,7 @@ See [VoiceOverrideRoom](Examples/VoiceOverrideRoom) for full details.
 | InteractMicrophone (Toggle with Use) | Toggle mic | `InteractMicActivation`, `PlayerAudioOverride` | Press Use to toggle on/off. |
 | InteractMicrophone (Toggle with Use + keeps ON state on drop) | Persistent toggle mic | `InteractMicActivation`, `PlayerAudioOverride` | Toggle mic that stays on when dropped. |
 
-See [PickupMicrophone](Examples/PickupMicrophone) for microphone architecture (MVC pattern).
+See [PickupMicrophone](PickupMicrophone) for microphone architecture (MVC pattern).
 
 ## World Audio
 

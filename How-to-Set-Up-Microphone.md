@@ -71,7 +71,7 @@ The microphone system uses MVC:
 
 ## See Also
 
-- [PickupMicrophone](Examples/PickupMicrophone) — component reference
+- [PickupMicrophone](PickupMicrophone) — component reference
 - [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) — custom zone creation (includes mic setup concepts)
 - [Private Voice Channels](Private-Voice-Channels) — channel behavior
 - [How to Set Up Voice Channels](How-to-Set-Up-Voice-Channels) — channel setup

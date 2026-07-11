@@ -48,4 +48,4 @@ When local player **exits** zone:
 
 - [PlayerAudioOverride](PlayerAudioOverride) — per-override audio settings
 - [Private Voice Channels](../Private-Voice-Channels) — channel concept
-- [VoiceOverrideTriggerZone](Examples/VoiceOverrideTriggerZone) — trigger zone that fires events
+- [VoiceOverrideTriggerZone](VoiceOverrideTriggerZone) — trigger zone that fires events

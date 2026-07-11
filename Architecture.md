@@ -71,7 +71,7 @@ The microphone subsystem uses the same MVC pattern:
 | Controller | `MicController` — activation logic (pickup/drop handled by `PickupMicrophone`) |
 | View | `MicView` — mic UI display |
 
-See [PickupMicrophone](Examples/PickupMicrophone) for microphone architecture details.
+See [PickupMicrophone](PickupMicrophone) for microphone architecture details.
 
 ## Core Components
 
@@ -206,9 +206,9 @@ TLP_Essentials (prefab, from tlp.udonutils dependency)
 
 | Prefab | Purpose | See Also |
 |--------|---------|----------|
-| [VoiceOverrideTriggerZone](Examples/VoiceOverrideTriggerZone) | Zone-based override (trigger enter/exit) | [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) |
-| [VoiceOverrideRoom](Examples/VoiceOverrideRoom) | Room with door/button enter/exit | [Private Voice Channels](Private-Voice-Channels) |
-| [VoiceOverrideDoor](Examples/VoiceOverrideDoor) | Door-based room enter/exit | [VoiceOverrideRoom](Examples/VoiceOverrideRoom) |
-| [VoiceOverrideRoomEnterButton](Examples/VoiceOverrideRoomEnterButton) | Button-based room enter | [VoiceOverrideRoom](Examples/VoiceOverrideRoom) |
-| [VoiceOverrideRoomExitButton](Examples/VoiceOverrideRoomExitButton) | Button-based room exit | [VoiceOverrideRoom](Examples/VoiceOverrideRoom) |
-| [PickupMicrophone](Examples/PickupMicrophone) | Microphone pickup item (MVC: MicModel/MicController/MicView) | |
+| [VoiceOverrideTriggerZone](VoiceOverrideTriggerZone) | Zone-based override (trigger enter/exit) | [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) |
+| [VoiceOverrideRoom](VoiceOverrideRoom) | Room with door/button enter/exit | [Private Voice Channels](Private-Voice-Channels) |
+| [VoiceOverrideDoor](VoiceOverrideDoor) | Door-based room enter/exit | [VoiceOverrideRoom](VoiceOverrideRoom) |
+| [VoiceOverrideRoomEnterButton](VoiceOverrideRoomEnterButton) | Button-based room enter | [VoiceOverrideRoom](VoiceOverrideRoom) |
+| [VoiceOverrideRoomExitButton](VoiceOverrideRoomExitButton) | Button-based room exit | [VoiceOverrideRoom](VoiceOverrideRoom) |
+| [PickupMicrophone](PickupMicrophone) | Microphone pickup item (MVC: MicModel/MicController/MicView) | |

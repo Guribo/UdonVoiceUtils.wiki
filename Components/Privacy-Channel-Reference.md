@@ -36,8 +36,8 @@ Additionally, at least one component is required to add/remove players from the 
 
 | Component | Add Mechanism | Remove Mechanism | Networking |
 |-----------|---------------|------------------|------------|
-| [PickupMicrophone](Examples/PickupMicrophone) | Item pickup | Item drop | Manually synchronized |
-| [VoiceOverrideTriggerZone](Examples/VoiceOverrideTriggerZone) | Player trigger enter | Player trigger exit | Local |
+| [PickupMicrophone](PickupMicrophone) | Item pickup | Item drop | Manually synchronized |
+| [VoiceOverrideTriggerZone](VoiceOverrideTriggerZone) | Player trigger enter | Player trigger exit | Local |
 
 Alternatively, you can integrate adding/removing of players into your own custom UdonSharpBehaviours. See the [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) for examples.
 
