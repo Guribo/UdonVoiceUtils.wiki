@@ -38,4 +38,4 @@ The UdonSharpBehaviour PickupMicrophone is a component which
 ## Related
 
 - [VoiceOverrideTriggerZone](VoiceOverrideTriggerZone) — zone-based override (no pickup needed)
-- [PlayerAudioOverride](../PlayerAudioOverride) — the override component
+- [PlayerAudioOverride](PlayerAudioOverride) — the override component

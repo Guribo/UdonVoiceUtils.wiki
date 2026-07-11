@@ -24,4 +24,4 @@
 
 - [DefaultPlayerOcclusion](DefaultPlayerOcclusion) — the real raycast-based strategy
 - [PlayerOcclusionStrategy](PlayerOcclusionStrategy) — the abstract interface
-- [Occlusion](../Occlusion) — how occlusion works
+- [Occlusion](Occlusion) — how occlusion works

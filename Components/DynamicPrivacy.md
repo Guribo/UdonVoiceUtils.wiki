@@ -1,6 +1,6 @@
 # DynamicPrivacy
 
-> **Example script** (`Runtime/Examples/`) — not a core component. See [Example Prefabs](../Example-Prefabs) for usage.
+> **Example script** (`Runtime/Examples/`) — not a core component. See [Example Prefabs](Example-Prefabs) for usage.
 
 Dynamically manages privacy channels for voice communication based on player presence. Automatically adds/removes a single privacy channel ID when the local player enters or exits the monitored area, providing seamless voice privacy control.
 
@@ -47,5 +47,5 @@ When local player **exits** zone:
 ## See Also
 
 - [PlayerAudioOverride](PlayerAudioOverride) — per-override audio settings
-- [Private Voice Channels](../Private-Voice-Channels) — channel concept
+- [Private Voice Channels](Private-Voice-Channels) — channel concept
 - [VoiceOverrideTriggerZone](VoiceOverrideTriggerZone) — trigger zone that fires events

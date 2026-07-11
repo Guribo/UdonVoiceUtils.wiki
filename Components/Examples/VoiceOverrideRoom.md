@@ -30,5 +30,5 @@ The prefab includes a `PlayerAudioOverride` on the root GameObject — adjust it
 - [VoiceOverrideDoor](VoiceOverrideDoor) — door-based enter/exit
 - [VoiceOverrideRoomEnterButton](VoiceOverrideRoomEnterButton) — button-based enter
 - [VoiceOverrideRoomExitButton](VoiceOverrideRoomExitButton) — button-based exit
-- [PlayerAudioOverride](../PlayerAudioOverride) — the override this room controls
-- [Tutorial #1](../Tutorial-#1-How-to-create-a-voice-override-zone) — how to create a voice override zone
+- [PlayerAudioOverride](PlayerAudioOverride) — the override this room controls
+- [Tutorial #1](Tutorial-#1-How-to-create-a-voice-override-zone) — how to create a voice override zone

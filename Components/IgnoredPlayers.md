@@ -34,4 +34,4 @@ controller.UnIgnorePlayer(player);  // remove from ignore list
 ## See Also
 
 - [PlayerAudioController](PlayerAudioController) — exposes `IgnorePlayer`/`UnIgnorePlayer`
-- [Audio Processing Pipeline](../Audio-Processing-Pipeline) — where ignored players are skipped
+- [Audio Processing Pipeline](Audio-Processing-Pipeline) — where ignored players are skipped

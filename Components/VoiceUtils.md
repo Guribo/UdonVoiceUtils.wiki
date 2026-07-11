@@ -68,4 +68,4 @@ Handles `Logarithmic`, `Linear`, and `Custom` rolloff modes. Returns `unimportan
 ## See Also
 
 - [PlayerAudioController](PlayerAudioController) — uses VoiceUtils for calculations
-- [Audio Processing Pipeline](../Audio-Processing-Pipeline) — where these utilities are applied
+- [Audio Processing Pipeline](Audio-Processing-Pipeline) — where these utilities are applied

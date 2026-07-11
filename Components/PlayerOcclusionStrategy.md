@@ -45,5 +45,5 @@ To create a custom occlusion strategy:
 
 - [DefaultPlayerOcclusion](DefaultPlayerOcclusion) — the default raycast strategy
 - [NullPlayerOcclusion](NullPlayerOcclusion) — passthrough (no occlusion)
-- [Occlusion](../Occlusion) — how occlusion works
-- [How to Set Up Occlusion](../How-to-Set-Up-Occlusion) — step-by-step setup
+- [Occlusion](Occlusion) — how occlusion works
+- [How to Set Up Occlusion](How-to-Set-Up-Occlusion) — step-by-step setup

@@ -35,6 +35,6 @@ Extends `PlayerOcclusionStrategy` — see [PlayerOcclusionStrategy](PlayerOcclus
 
 ## See Also
 
-- [Occlusion](../Occlusion) — how occlusion works
+- [Occlusion](Occlusion) — how occlusion works
 - [AudioObstacle](AudioObstacle) — per-obstacle clarity component
 - [NullPlayerOcclusion](NullPlayerOcclusion) — no occlusion passthrough

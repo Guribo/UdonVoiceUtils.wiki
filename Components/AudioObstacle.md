@@ -54,7 +54,7 @@ The `OcclusionMask` field on the [PlayerAudioController](PlayerAudioController) 
 
 ## See Also
 
-- [Occlusion](../Occlusion) — how occlusion works
-- [How to Set Up Occlusion](../How-to-Set-Up-Occlusion) — step-by-step setup
+- [Occlusion](Occlusion) — how occlusion works
+- [How to Set Up Occlusion](How-to-Set-Up-Occlusion) — step-by-step setup
 - [DefaultPlayerOcclusion](DefaultPlayerOcclusion) — the raycast strategy
-- [Troubleshooting](../Troubleshooting#occlusion-not-working) — common issues
+- [Troubleshooting](Troubleshooting#occlusion-not-working) — common issues

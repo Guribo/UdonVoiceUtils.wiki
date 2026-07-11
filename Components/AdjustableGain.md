@@ -1,6 +1,6 @@
 # AdjustableGain
 
-> **Example script** (`Runtime/Examples/`) — not a core component. See [Example Prefabs](../Example-Prefabs) for usage.
+> **Example script** (`Runtime/Examples/`) — not a core component. See [Example Prefabs](Example-Prefabs) for usage.
 
 Synced UI slider controlling voice gain on multiple PlayerAudioOverrides. Optionally restricts control to whitelisted players.
 

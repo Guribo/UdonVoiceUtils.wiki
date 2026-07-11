@@ -24,4 +24,4 @@ The UdonSharpBehaviour VoiceOverrideTriggerZone is a component which
 
 ## Related
 
-- [PlayerAudioOverride](../PlayerAudioOverride) — the override this zone controls
+- [PlayerAudioOverride](PlayerAudioOverride) — the override this zone controls
