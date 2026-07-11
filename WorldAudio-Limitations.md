@@ -18,14 +18,6 @@ Once an `AudioSource` is registered with WorldAudio, you **should not** control 
 
 **Workaround:** Use `AudioSourceStateController` (on the same GameObject) to control play/pause/stop. For manual control, do not register the AudioSource with WorldAudio. See [WorldAudio Limits Reference](WorldAudio-Limits-Reference#direct-control-restrictions) for details.
 
-## Only One Listener
-
-The WorldAudio system assumes **exactly one `AudioListener`** in the scene. Multiple listeners are not supported.
-
-**Why:** Importance calculations and occlusion raycasts are relative to a single listener position. Multiple listeners would require duplicating these calculations.
-
-**Workaround:** Use a single camera with an `AudioListener`. Do not add `AudioListener` to other cameras. See [WorldAudio Limits Reference](WorldAudio-Limits-Reference#single-listener-requirement) for details.
-
 ## Platform Audio Limits
 
 VRChat imposes platform limits on active audio sources. See [WorldAudio Limits Reference](WorldAudio-Limits-Reference#vrchat-audio-limits) for the full table and how WorldAudio manages these limits.
