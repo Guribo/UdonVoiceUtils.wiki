@@ -68,7 +68,7 @@ See [Getting Started](Getting-Started) for walkthrough, or [Installation](Instal
 | [PlayerAudioOverride](Components/PlayerAudioOverride) | Per-zone override settings |
 | [PlayerAudioOverrideList](Components/PlayerAudioOverrideList) | Sorted list of overrides per player |
 | [PlayerAudioView](Components/PlayerAudioView) | UI view for audio settings |
-| [WorldAudioController](Components/WorldAudioController) | Emitter update controller (importance-based) |
+| [WorldAudioController](WorldAudioController) | Emitter update controller (importance-based) |
 | [OccludedEmitter](Components/OccludedEmitter) | Per-emitter lifecycle management |
 | [AudioSourceStateController](Components/AudioSourceStateController) | Play/pause/cull state machine |
 | [AudioObstacle](Components/AudioObstacle) | Per-obstacle occlusion config |
