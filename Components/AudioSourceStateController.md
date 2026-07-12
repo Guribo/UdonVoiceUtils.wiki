@@ -12,6 +12,12 @@
 
 Part of the WorldAudio subsystem. One per `OccludedEmitter`. Automatically called during emitter updates — world creators do not interact with this component directly.
 
+## Configuration
+
+| Field | Default | Description |
+|-------|---------|-------------|
+| `LowLatencyMode` | `true` | When enabled, reactivating a culled emitter recalculates its priority instantly instead of waiting for the next update cycle. Enable for short-duration sounds (gunshots, explosions) that need to be audible immediately. May cause a minor hitch if many emitters are started/unpaused in the same frame. |
+
 ## Culling Behavior
 
 When an emitter is culled (beyond max active sources or privacy-gated):
