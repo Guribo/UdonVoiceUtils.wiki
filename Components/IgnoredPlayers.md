@@ -21,8 +21,8 @@ Tracks player IDs that should not be affected by the audio controller. Ignored p
 Via `PlayerAudioController`:
 
 ```csharp
-controller.IgnorePlayer(player);    // add to ignore list
-controller.UnIgnorePlayer(player);  // remove from ignore list
+controller._IgnorePlayer(player);    // add to ignore list
+controller._UnIgnorePlayer(player);  // remove from ignore list
 ```
 
 ## Behavior
@@ -33,5 +33,5 @@ controller.UnIgnorePlayer(player);  // remove from ignore list
 
 ## See Also
 
-- [PlayerAudioController](PlayerAudioController) — exposes `IgnorePlayer`/`UnIgnorePlayer`
+- [PlayerAudioController](PlayerAudioController) — exposes `_IgnorePlayer`/`_UnIgnorePlayer`
 - [Audio Processing Pipeline](Audio-Processing-Pipeline) — where ignored players are skipped

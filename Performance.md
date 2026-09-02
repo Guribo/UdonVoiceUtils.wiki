@@ -1,7 +1,7 @@
 # Performance (Archived)
 
 > **⚠ ARCHIVED** — This page contains historical data from **v0.7_beta** with **Unity 2018** and **VRChat Build 1102**.
-> Current version is **v6.0.0** on **Unity 2022.3.22f1**. Numbers are indicative only and do not reflect current performance.
+> Current version is **v7.0.0** on **Unity 2022.3.22f1**. Numbers are indicative only and do not reflect current performance.
 > This page is kept for historical reference. If you have fresh benchmark data, please contribute.
 
 * Tested with version **v0.7_beta**

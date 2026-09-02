@@ -22,7 +22,7 @@
 
 ## Can I use multiple PlayerAudioControllers?
 
-**No.** UVU is designed for exactly one `PlayerAudioController` per scene. `FindPlayerAudioController()` uses `GameObject.Find()` which returns the first match. Multiple controllers would conflict.
+**No.** UVU is designed for exactly one `PlayerAudioController` per scene. `_FindPlayerAudioController()` uses `GameObject.Find()` which returns the first match. Multiple controllers would conflict.
 
 ## How many players can it handle?
 

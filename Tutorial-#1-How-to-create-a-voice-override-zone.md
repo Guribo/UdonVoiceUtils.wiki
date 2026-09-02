@@ -3,7 +3,7 @@
 >
 > **You do not need to recreate it to have override zones. A working prefab you can use is already included in the Unity package!**
 
-**Prerequisites:** VRChat World SDK 3.10.3+ and UdonVoiceUtils 6.0.0+
+**Prerequisites:** VRChat World SDK 3.10.3+ and UdonVoiceUtils 7.0.0+
 ---
 
 # Overview
@@ -138,7 +138,7 @@ In this tutorial you will learn how to
        }
    
        // add the player to the override (returns true if successful)
-       PlayerAudioOverride.AddPlayer(player);
+       PlayerAudioOverride._AddPlayer(player);
    }
    ````
 
@@ -154,7 +154,7 @@ In this tutorial you will learn how to
        }
    
        // remove player from the override (returns true if successful)
-       PlayerAudioOverride.RemovePlayer(player);
+       PlayerAudioOverride._RemovePlayer(player);
    }
    ````
    
@@ -180,7 +180,7 @@ In this tutorial you will learn how to
                }
    
                // add the player to the override (returns true if successful)
-               PlayerAudioOverride.AddPlayer(player);
+               PlayerAudioOverride._AddPlayer(player);
            }
    
            public override void OnPlayerTriggerExit(VRCPlayerApi player)
@@ -192,7 +192,7 @@ In this tutorial you will learn how to
                }
    
                // remove player from the override (returns true if successful)
-               PlayerAudioOverride.RemovePlayer(player);
+               PlayerAudioOverride._RemovePlayer(player);
            }
        }
    }

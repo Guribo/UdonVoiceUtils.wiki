@@ -34,7 +34,7 @@ PostLateUpdate (every frame)
 #### 2. Find Highest-Priority Override
 
 - Check the player's `PlayerAudioOverrideList`
-- `GetMaxPriority()` returns the override with highest priority
+- `_GetMaxPriority()` returns the override with highest priority
 - If no override → use global configuration
 
 #### 3. Channel Check (Privacy)

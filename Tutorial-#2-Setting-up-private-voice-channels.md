@@ -80,8 +80,8 @@ The **VoiceOverrideTriggerZone** prefab combines everything on one GameObject:
 VoiceOverrideTriggerZone
 ├─ BoxCollider (IsTrigger)
 ├─ VoiceOverrideTriggerZone script
-│   └─ OnPlayerTriggerEnter → AddPlayer to override
-│   └─ OnPlayerTriggerExit → RemovePlayer from override
+│   └─ OnPlayerTriggerEnter → _AddPlayer to override
+│   └─ OnPlayerTriggerExit → _RemovePlayer from override
 ├─ PlayerAudioOverride
 │   └─ PrivacyChannelId = channel number
 │   └─ MuteOutsiders = true
@@ -89,7 +89,7 @@ VoiceOverrideTriggerZone
 ```
 
 When a player enters the trigger:
-1. VoiceOverrideTriggerZone calls `AddPlayer` on PlayerAudioOverride
+1. VoiceOverrideTriggerZone calls `_AddPlayer` on PlayerAudioOverride
 2. PlayerAudioOverride assigns the player to the channel
 3. PlayerAudioController mutes audio from players in other channels
 

@@ -17,18 +17,18 @@ The UdonSharpBehaviour PlayerAudioOverrideList is the component which
 
 | Method | Returns | Description |
 |--------|---------|-------------|
-| `AddOverride(PlayerAudioOverride)` | `bool` | Add an override, maintaining priority sort order |
-| `RemoveOverride(PlayerAudioOverride)` | `int` | Remove an override, returns remaining count |
-| `GetMaxPriority(VRCPlayerApi, out PlayerAudioOverride)` | `bool` | Get the highest-priority override not blacklisting the player |
+| `_AddOverride(PlayerAudioOverride)` | `bool` | Add an override, maintaining priority sort order |
+| `_RemoveOverride(PlayerAudioOverride)` | `int` | Remove an override, returns remaining count |
+| `_GetMaxPriority(VRCPlayerApi, out PlayerAudioOverride)` | `bool` | Get the highest-priority override not blacklisting the player |
 | `Get(int index)` | `PlayerAudioOverride` | Get override at index (consolidates invalid entries first) |
 | `Contains(PlayerAudioOverride)` | `bool` | Check if the list contains a specific override |
 | `Overrides` | `int` | Number of valid overrides in the list |
 
 ## Behavior
 
-- When `AddOverride` is called, the override is inserted at the correct position based on priority
-- When `Get` or `GetMaxPriority` is called, invalid (destroyed) entries are automatically consolidated
-- `RemoveOverride` compacts the array and returns the new count
+- When `_AddOverride` is called, the override is inserted at the correct position based on priority
+- When `Get` or `_GetMaxPriority` is called, invalid (destroyed) entries are automatically consolidated
+- `_RemoveOverride` compacts the array and returns the new count
 
 ## Related
 

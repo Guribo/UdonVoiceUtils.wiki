@@ -6,22 +6,22 @@
 
 ## Methods
 
-### FindPlayerAudioController()
+### _FindPlayerAudioController()
 
 Searches the scene for the `TLP_PlayerAudioController` GameObject and returns its `PlayerAudioController` component.
 
 ```csharp
-PlayerAudioController controller = VoiceUtils.FindPlayerAudioController();
+PlayerAudioController controller = VoiceUtils._FindPlayerAudioController();
 ```
 
 Returns `null` if not found. Logs error to console.
 
-### FindWorldAudioController()
+### _FindWorldAudioController()
 
 Searches the scene for the `TLP_WorldAudioController` GameObject and returns its `WorldAudioController` component.
 
 ```csharp
-WorldAudioController controller = VoiceUtils.FindWorldAudioController();
+WorldAudioController controller = VoiceUtils._FindWorldAudioController();
 ```
 
 Returns `null` if not found. Logs error to console.
@@ -49,7 +49,7 @@ Logarithmic audio rolloff from min distance outward.
 
 Returns `0-1`.
 
-### CalculateImportance(emitterPosition, listenerHeadPosition, audioSource, isReceivingStart, hasStartedOk, unimportanceOffset, priorityWeight)
+### _CalculateImportance(emitterPosition, listenerHeadPosition, audioSource, isReceivingStart, hasStartedOk, unimportanceOffset, priorityWeight)
 
 Calculates importance score for audio source prioritization. Used by the time-sliced update system to determine which audio sources matter most.
 

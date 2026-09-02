@@ -1,7 +1,7 @@
 # Reverb In VRChat (Archived)
 
 > **⚠ ARCHIVED** — These test results were performed on **VRChat Build 1102** (circa 2019).
-> Reverb behavior may have changed in newer SDK/VRChat versions. Current package version: **v6.0.0** on **Unity 2022.3.22f1**.
+> Reverb behavior may have changed in newer SDK/VRChat versions. Current package version: **v7.0.0** on **Unity 2022.3.22f1**.
 > This page is kept for historical reference. If you have updated test results, please contribute.
 
 ## Test Results

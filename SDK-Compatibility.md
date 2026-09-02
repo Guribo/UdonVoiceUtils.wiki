@@ -14,8 +14,8 @@ VRChat SDK and Unity version requirements for UdonVoiceUtils.
 
 | Package | Version | Purpose |
 |---------|---------|---------|
-| `tlp.udonutils` | ^14.0.0 | Base TLP utilities (logging, MVC, testing) |
-| `tlp.udonavltree` | ^1.0.0 | AVL tree for importance sorting |
+| `tlp.udonutils` | ^15.0.3 | Base TLP utilities (logging, MVC, testing) |
+| `tlp.udonavltree` | ^2.0.0 | AVL tree for importance sorting |
 
 ## Deprecated SDK Versions
 

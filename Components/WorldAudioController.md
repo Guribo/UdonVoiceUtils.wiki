@@ -25,7 +25,7 @@ Only one allowed per scene. Reads configuration from `PlayerAudioController`.
 | Field | Type | Purpose |
 |-------|------|---------|
 | `ImportanceTree` | `AvlTree` | AVL tree for importance-based sorting |
-| `PlayerAudioController` | `PlayerAudioController` | Reads occlusion config and local override from this. Resolved at runtime via `VoiceUtils.FindPlayerAudioController()` |
+| `PlayerAudioController` | `PlayerAudioController` | Reads occlusion config and local override from this. Resolved at runtime via `VoiceUtils._FindPlayerAudioController()` |
 | `PartitionState` | `PartitionState` | Partition configuration |
 | `PartitionCursor` | `PartitionCursor` | Round-robin iteration state |
 | `EmitterRegistry` | `EmitterRegistry` | Tracks active emitters |

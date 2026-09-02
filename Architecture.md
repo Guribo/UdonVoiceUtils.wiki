@@ -165,12 +165,12 @@ Groups of players who can hear each other but not others. Used for private rooms
 ### Player Voice (PlayerAudioController)
 
 ```
-1. Player enters zone → AddOverride() called on PlayerAudioOverrideList
+1. Player enters zone → _AddOverride() called on PlayerAudioOverrideList
 2. Each frame → PlayerAudioController processes time-sliced player updates
 3. For each player → find highest-priority override from list
 4. Apply override settings (voice range, gain, occlusion, etc.)
 5. Handle occlusion via PlayerOcclusionStrategy
-6. Player leaves zone → RemoveOverride() called
+6. Player leaves zone → _RemoveOverride() called
 ```
 
 ### World Audio (WorldAudioController)
